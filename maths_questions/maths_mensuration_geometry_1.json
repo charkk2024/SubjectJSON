@@ -1,0 +1,318 @@
+{
+  "id": "math_topic_005",
+  "title": "Mensuration & Geometry 1 (Areas & Volumes)",
+  "slug": "mensuration-geometry-1",
+  "description": "Area formulas for plane figures and volume formulas for common solids. Includes strategies for composite shapes, unit conversion, and common exam shortcuts.",
+  "subject": "mathematics",
+  "exams": ["JAMB", "WAEC", "GCE"],
+  "priority": "high",
+  "estimatedQuestions": {
+    "JAMB": "5-9 questions",
+    "WAEC": "6-12 questions",
+    "GCE": "5-10 questions"
+  },
+  "topic": "mensuration_geometry_areas_volumes",
+  "learningObjectives": [
+    "Recall and apply area formulas for rectangles, squares, parallelograms, triangles, trapezia and circles",
+    "Compute areas of composite plane figures by decomposing into basic shapes",
+    "Convert between units (cm^2, m^2) correctly when computing areas",
+    "Recall and apply volume formulas for prisms, cylinders, cones, spheres, cubes and cuboids",
+    "Solve mensuration problems involving surface area where required and choose correct formula",
+    "Use appropriate rounding and keep track of pi usage (use 22/7 only when stated)"
+  ],
+  "keyFormulas": [
+    "Rectangle area: A = l × w",
+    "Square area: A = s^2",
+    "Parallelogram area: A = b × h",
+    "Triangle area: A = (1/2) × base × height",
+    "Trapezium area: A = ( (a + b) / 2 ) × h",
+    "Circle area: A = π r^2",
+    "Circumference: C = 2 π r",
+    "Cuboid volume: V = l × w × h",
+    "Cube volume: V = s^3",
+    "Prism/Cylinder volume: V = base area × height (cylinder: V = π r^2 h)",
+    "Cone volume: V = (1/3) π r^2 h",
+    "Sphere volume: V = (4/3) π r^3",
+    "Surface area (cube): 6 s^2; (cuboid): 2(lw + lh + wh); (sphere): 4 π r^2"
+  ],
+  "commonExamMistakes": [
+    "Forgetting to convert units before multiplying (e.g., mixing cm and m)",
+    "Using diameter where radius is required (or vice versa) in circle formulas",
+    "Using 22/7 for pi without checking question allowance — causes small errors",
+    "Mixing up area and perimeter formulas (e.g., using perimeter instead of area)",
+    "Forgetting factor 1/3 for cone volume or 1/2 for triangle area",
+    "Not decomposing composite shapes properly before summing areas/volumes",
+    "Rounding too early — lose precision, especially with pi"
+  ],
+  "conceptCards": [
+    {
+      "id": "math_concept_041",
+      "title": "Area of Rectangles, Squares & Parallelograms",
+      "content": "Basic area rules: rectangle A = l×w, square A = s^2, parallelogram A = b×h.",
+      "detailedExplanation": "Rectangle area is length times width. A square is a special rectangle with equal sides. For a parallelogram, base times perpendicular height gives area (not slanted side).",
+      "examTip": "Always use the perpendicular height for parallelograms — not the slanted side.",
+      "exercise": "Find area of a rectangle 12 cm by 5 cm.",
+      "exerciseAnswer": "A = 12 × 5 = 60 cm^2.",
+      "keyTakeaway": "Use perpendicular measurements; watch for units."
+    },
+    {
+      "id": "math_concept_042",
+      "title": "Area of Triangles & Trapezia",
+      "content": "Triangle: A = 1/2 × base × height. Trapezium: A = ((a + b) / 2) × h where a and b are parallel sides.",
+      "detailedExplanation": "For triangles, height must be perpendicular to the chosen base. For trapezia, average the two parallel sides then multiply by height.",
+      "examTip": "Split an irregular trapezium into rectangles and triangles when necessary.",
+      "exercise": "Area of triangle with base 10 cm and height 6 cm.",
+      "exerciseAnswer": "A = 1/2 × 10 × 6 = 30 cm^2.",
+      "keyTakeaway": "Never use slanted side as height; always find perpendicular height."
+    },
+    {
+      "id": "math_concept_043",
+      "title": "Area & Circumference of Circles",
+      "content": "Circle area A = π r^2 and circumference C = 2 π r. Radius r is half the diameter d (r = d/2).",
+      "detailedExplanation": "When diameter is given, divide by 2 to get r for area formula. Use π ≈ 3.1416 or 22/7 only when question allows/requests it.",
+      "examTip": "Check whether the question expects exact (π left symbolically) or decimal answers.",
+      "exercise": "Find area of circle with diameter 14 cm (use π = 22/7).",
+      "exerciseAnswer": "r = 7 → A = π r^2 = (22/7) × 49 = 154 cm^2.",
+      "keyTakeaway": "Pay attention to whether diameter or radius is provided; unit squared for area."
+    },
+    {
+      "id": "math_concept_044",
+      "title": "Volumes of Prisms and Cylinders",
+      "content": "Volume = base area × height. For cylinders, V = π r^2 h. Prisms follow same rule with polygonal base area.",
+      "detailedExplanation": "Compute base area first (e.g., triangular base) then multiply by prism height. Units are cubic.",
+      "examTip": "Check that height is the distance between bases (perpendicular).",
+      "exercise": "Volume of cylinder: r = 3 cm, h = 10 cm (use π = 3.14).",
+      "exerciseAnswer": "V = π r^2 h = 3.14 × 9 × 10 = 282.6 cm^3.",
+      "keyTakeaway": "Always keep track of units: cm^3, m^3, etc."
+    },
+    {
+      "id": "math_concept_045",
+      "title": "Volumes of Cones, Spheres & Composite Solids",
+      "content": "Cone V = (1/3) π r^2 h, sphere V = (4/3) π r^3. Composite solids combine volumes of parts.",
+      "detailedExplanation": "When solids are combined or removed (hollow), add/subtract their volumes. For cones and spheres, ensure r is used correctly and note the 1/3 factor for cones.",
+      "examTip": "For frustums or truncated shapes, subtract top cone from full cone. Use exact pi for symbolic answers.",
+      "exercise": "Volume of sphere r=3 cm (use π = 3.14).",
+      "exerciseAnswer": "V = (4/3)πr^3 = (4/3) × 3.14 × 27 = 113.04 cm^3 (approx).",
+      "keyTakeaway": "Composite volume = sum(sub-volumes) — subtract hollow parts."
+    },
+        {
+      "id": "math_concept_046",
+      "title": "Surface Area of Common Solids",
+      "content": "Formulas for total surface area of cubes, cuboids, cylinders, cones and spheres.",
+      "detailedExplanation": "Cube: 6s². Cuboid: 2(lw + lh + wh). Cylinder: 2πr² + 2πrh = 2πr(r+h). Cone: πr² + πrl (where l is slant height). Sphere: 4πr². Surface area measures the total area of all exposed surfaces.",
+      "examTip": "For cylinders and cones, remember to include the circular base(s) in total surface area.",
+      "exercise": "Find surface area of cube with side 5 cm.",
+      "exerciseAnswer": "SA = 6 × 5² = 6 × 25 = 150 cm²",
+      "keyTakeaway": "Surface area includes ALL faces; volume is space inside."
+    },
+    {
+      "id": "math_concept_047",
+      "title": "Composite Shapes - Area Strategy",
+      "content": "Breaking complex shapes into simpler components to find total area.",
+      "detailedExplanation": "Identify basic shapes within the composite figure (rectangles, triangles, circles, etc.). Calculate each area separately, then add or subtract as needed. Watch for overlapping or missing parts.",
+      "examTip": "Draw dotted lines to show how you're decomposing the shape - this helps avoid missing parts.",
+      "exercise": "Find area of an L-shaped figure made of two rectangles: 10×4 and 6×3 attached.",
+      "exerciseAnswer": "Area = (10×4) + (6×3) = 40 + 18 = 58 units² (or subtract overlap if they share part)",
+      "keyTakeaway": "Divide and conquer: break complex shapes into simple ones you know."
+    },
+    {
+      "id": "math_concept_048",
+      "title": "Unit Conversion in Mensuration",
+      "content": "Converting between different units of area and volume correctly.",
+      "detailedExplanation": "Area: 1 m² = 10,000 cm² (100×100). Volume: 1 m³ = 1,000,000 cm³ (100×100×100). Length: 1 m = 100 cm. Be careful - area conversion is square of length conversion, volume is cube.",
+      "examTip": "Convert to same units BEFORE calculating to avoid decimal place errors.",
+      "exercise": "Convert 2.5 m³ to cm³.",
+      "exerciseAnswer": "2.5 × 1,000,000 = 2,500,000 cm³",
+      "keyTakeaway": "Area: square the conversion factor; Volume: cube the conversion factor."
+    },
+    {
+      "id": "math_concept_049",
+      "title": "Capacity and Volume Relationships",
+      "content": "Understanding the connection between volume and capacity measurements.",
+      "detailedExplanation": "Volume measures space, capacity measures how much a container can hold. 1 cm³ = 1 mL, 1000 cm³ = 1 L, 1 m³ = 1000 L. These conversions are exact and frequently tested.",
+      "examTip": "When converting between volume and capacity, use the exact relationships: cm³ ↔ mL, m³ ↔ kL.",
+      "exercise": "A tank has volume 2.5 m³. What is its capacity in liters?",
+      "exerciseAnswer": "2.5 m³ = 2.5 × 1000 = 2500 L",
+      "keyTakeaway": "1 cm³ = 1 mL, 1 m³ = 1000 L - memorize these exact conversions."
+    },
+    {
+      "id": "math_concept_050",
+      "title": "Problem Solving with Ratios in Similar Shapes",
+      "content": "Using scale factors to find areas and volumes of similar shapes.",
+      "detailedExplanation": "For similar shapes, if length scale factor = k, then area scale factor = k², and volume scale factor = k³. This works for any similar figures regardless of shape.",
+      "examTip": "When sizes change but shape stays the same, use the square/cube relationship for area/volume.",
+      "exercise": "Two similar cubes: side ratio 1:3. What is their volume ratio?",
+      "exerciseAnswer": "Volume ratio = (1:3)³ = 1:27",
+      "keyTakeaway": "Length : Area : Volume = k : k² : k³ for similar shapes."
+    }
+  ],
+  "cards": [
+    {
+      "id": "math_card_041",
+      "keypoint": "Rectangle area = length × width",
+      "mnemonic": "L×W fills the space",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Area of rectangle 8 cm by 5 cm is:",
+        "options": ["40 cm^2", "13 cm^2", "3 cm^2", "80 cm^2"],
+        "answer": "40 cm^2",
+        "explanation": "A = l × w = 8 × 5 = 40 cm^2."
+      }
+    },
+    {
+      "id": "math_card_042",
+      "keypoint": "Triangle area = 1/2 × base × height",
+      "mnemonic": "Half the rectangle",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+      "quiz": {
+        "question": "Triangle with base 12 cm and height 5 cm has area:",
+        "options": ["30 cm^2", "60 cm^2", "17 cm^2", "7 cm^2"],
+        "answer": "30 cm^2",
+        "explanation": "A = 1/2 × 12 × 5 = 30 cm^2."
+      }
+    },
+    {
+      "id": "math_card_043",
+      "keypoint": "Circle area = π r^2 (r = d/2)",
+      "mnemonic": "Pi times radius squared",
+      "examFocus": {"JAMB": "High", "WAEC": "Medium", "GCE": "High"},
+      "quiz": {
+        "question": "A circle has diameter 10 cm. Its area (use π = 3.14) is:",
+        "options": ["78.5 cm^2", "31.4 cm^2", "157 cm^2", "3.14 cm^2"],
+        "answer": "78.5 cm^2",
+        "explanation": "r = 5 → A = 3.14 × 25 = 78.5 cm^2."
+      }
+    },
+    {
+      "id": "math_card_044",
+      "keypoint": "Cylinder volume = π r^2 h",
+      "mnemonic": "Base area times height",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+      "quiz": {
+        "question": "Cylinder r=2 cm, h=7 cm. Volume (π=3.14):",
+        "options": ["87.92 cm^3", "28 cm^3", "14 cm^3", "175 cm^3"],
+        "answer": "87.92 cm^3",
+        "explanation": "V = π r^2 h = 3.14 × 4 × 7 = 87.92 cm^3."
+      }
+    },
+    {
+      "id": "math_card_045",
+      "keypoint": "Cone volume = 1/3 π r^2 h; Sphere = 4/3 π r^3",
+      "mnemonic": "Cone one-third, Sphere four-thirds",
+      "examFocus": {"JAMB": "Medium", "WAEC": "Medium", "GCE": "High"},
+      "quiz": {
+        "question": "Which gives the correct volume of a cone?",
+        "options": ["(1/3) π r^2 h", "π r^2 h", "(4/3) π r^3", "π r h"],
+        "answer": "(1/3) π r^2 h",
+        "explanation": "Cone has one-third of cylinder with same base and height."
+      }
+    },
+        {
+      "id": "math_card_046",
+      "keypoint": "Cube surface area = 6s²",
+      "mnemonic": "Six sides, each s squared",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Surface area of cube with side 4 cm is:",
+        "options": ["96 cm²", "64 cm²", "16 cm²", "24 cm²"],
+        "answer": "96 cm²",
+        "explanation": "6 × 4² = 6 × 16 = 96 cm²"
+      }
+    },
+    {
+      "id": "math_card_047",
+      "keypoint": "1 m³ = 1000 liters",
+      "mnemonic": "Cubic meter equals thousand liters",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+      "quiz": {
+        "question": "How many liters in 0.5 m³?",
+        "options": ["500 L", "50 L", "5000 L", "5 L"],
+        "answer": "500 L",
+        "explanation": "0.5 × 1000 = 500 L"
+      }
+    },
+    {
+      "id": "math_card_048",
+      "keypoint": "Area scale factor = (length SF)²",
+      "mnemonic": "Square the length change for area",
+      "examFocus": {"JAMB": "Medium", "WAEC": "Medium", "GCE": "High"},
+      "quiz": {
+        "question": "If lengths double, area becomes:",
+        "options": ["4 times", "2 times", "8 times", "Same"],
+        "answer": "4 times",
+        "explanation": "Area scale factor = 2² = 4"
+      }
+    },
+    {
+      "id": "math_card_049",
+      "keypoint": "Volume scale factor = (length SF)³",
+      "mnemonic": "Cube the length change for volume",
+      "examFocus": {"JAMB": "Medium", "WAEC": "Medium", "GCE": "High"},
+      "quiz": {
+        "question": "If lengths triple, volume becomes:",
+        "options": ["27 times", "9 times", "3 times", "6 times"],
+        "answer": "27 times",
+        "explanation": "Volume scale factor = 3³ = 27"
+      }
+    },
+    {
+      "id": "math_card_050",
+      "keypoint": "1 cm³ = 1 mL exactly",
+      "mnemonic": "Cubic centimeter equals milliliter",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "250 cm³ = how many mL?",
+        "options": ["250 mL", "25 mL", "2500 mL", "2.5 mL"],
+        "answer": "250 mL",
+        "explanation": "1 cm³ = 1 mL, so 250 cm³ = 250 mL"
+      }
+    }
+  ],
+  "jambPracticeQuestions": [
+    {
+      "id": "math_jamb_021",
+      "question": "Find the area of a trapezium with parallel sides 8 cm and 14 cm and height 5 cm.",
+      "options": ["55 cm^2", "110 cm^2", "50 cm^2", "44 cm^2"],
+      "answer": "55 cm^2",
+      "explanation": "A = ((a + b)/2) × h = ((8+14)/2) × 5 = (22/2) × 5 = 11 × 5 = 55 cm^2.",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_022",
+      "question": "A circle has circumference 31.4 cm. Using π = 3.14, find its area.",
+      "options": ["78.5 cm^2", "31.4 cm^2", "15.7 cm^2", "314 cm^2"],
+      "answer": "78.5 cm^2",
+      "explanation": "C = 2πr → r = C/(2π) = 31.4/(2×3.14)=5. Area = π r^2 = 3.14 × 25 = 78.5 cm^2.",
+      "difficulty": "Medium",
+      "exams": ["WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_023",
+      "question": "Volume of a cuboid is 3600 cm^3. If length = 30 cm and width = 6 cm, find height.",
+      "options": ["20 cm", "10 cm", "2 cm", "50 cm"],
+      "answer": "20 cm",
+      "explanation": "V = l × w × h → h = V / (l × w) = 3600 / (30 × 6) = 3600 / 180 = 20 cm.",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "GCE"]
+    },
+    {
+      "id": "math_jamb_024",
+      "question": "Find the volume of a cone with radius 3 cm and height 9 cm (use π = 3.14).",
+      "options": ["84.78 cm^3", "254.34 cm^3", "84.78 cm^2", "28.26 cm^3"],
+      "answer": "84.78 cm^3",
+      "explanation": "V = (1/3)πr^2h = (1/3)×3.14×9×9 = (1/3)×3.14×81 = 3.14×27 = 84.78 cm^3.",
+      "difficulty": "Medium",
+      "exams": ["JAMB", "WAEC"]
+    },
+    {
+      "id": "math_jamb_025",
+      "question": "A sphere has diameter 10 cm. Find its volume (use π = 22/7).",
+      "options": ["4188.79 cm^3", "523.6 cm^3", "251.2 cm^3", "1047.2 cm^3"],
+      "answer": "523.6 cm^3",
+      "explanation": "r = 5 cm. V = (4/3)πr^3 = (4/3)×(22/7)×125 ≈ 523.6 cm^3 (approx).",
+      "difficulty": "Medium",
+      "exams": ["WAEC", "GCE"]
+    }
+  ]
+}

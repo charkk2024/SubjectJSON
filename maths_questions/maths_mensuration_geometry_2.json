@@ -1,0 +1,324 @@
+{
+  "id": "math_topic_006",
+  "title": "Mensuration & Geometry 2 (Angles & Circle Theorems)",
+  "slug": "mensuration-geometry-2-angles-circle-theorems",
+  "description": "Core angle rules, parallel-line relationships, polygon angle sums, and all major circle theorems used in WAEC, NECO, GCE, and JAMB.",
+  "subject": "mathematics",
+  "exams": ["JAMB", "WAEC", "GCE"],
+  "priority": "high",
+  "estimatedQuestions": {
+    "JAMB": "4–7 questions",
+    "WAEC": "6–10 questions",
+    "GCE": "5–8 questions"
+  },
+  "topic": "angles_circle_theorems",
+
+  "learningObjectives": [
+    "Apply angle sum of triangle (180°) and quadrilateral (360°)",
+    "Use vertically opposite angles, complementary and supplementary angles",
+    "Solve parallel-line angles using alternate, corresponding and co-interior rules",
+    "Apply exterior angle of a triangle and polygon angle sum",
+    "Use circle theorems: angle in a semicircle = 90°, cyclic quadrilateral opposite angles sum to 180°",
+    "Apply theorem: angles in the same segment are equal",
+    "Use tangent-radius right-angle theorem",
+    "Solve geometry problems involving mixed angle rules and circle theorems"
+  ],
+
+  "keyFormulas": [
+    "Angle sum of triangle: 180°",
+    "Angle sum of quadrilateral: 360°",
+    "Polygon interior angle sum: (n − 2) × 180°",
+    "Exterior angle of a regular polygon: 360° / n",
+    "Alternate angles: equal",
+    "Corresponding angles: equal",
+    "Co-interior angles: sum to 180°",
+    "Angle in a semicircle: 90°",
+    "Angles in the same segment: equal",
+    "Opposite angles in a cyclic quadrilateral: 180°",
+    "Tangent meets radius at 90°"
+  ],
+
+  "commonExamMistakes": [
+    "Forgetting that alternate and corresponding angles are equal in parallel lines",
+    "Using interior angle sum incorrectly for triangles or polygons",
+    "Mixing up cyclic quadrilateral rule with parallelogram rule",
+    "Incorrectly assuming all quadrilaterals have equal angles",
+    "Forgetting tangent is perpendicular to radius",
+    "Thinking all angles formed in a circle are 90°, not just those in a semicircle",
+    "Ignoring that angles in the same segment must subtend **same chord**"
+  ],
+
+  "conceptCards": [
+    {
+      "id": "math_concept_051",
+      "title": "Basic Angle Relationships",
+      "content": "Vertically opposite angles are equal; supplementary angles sum to 180°; complementary sum to 90°.",
+      "detailedExplanation": "Opposite angles occur when two straight lines cross. Adjacent angles on a straight line form 180°. Complementary pairs commonly appear in right-angle problems.",
+      "examTip": "Always check for vertically opposite angles before solving.",
+      "exercise": "Find x if angles on a straight line are x and 120°.",
+      "exerciseAnswer": "x = 180° - 120° = 60°",
+      "keyTakeaway": "Look for straight-line or vertical angles to simplify questions."
+    },
+    {
+      "id": "math_concept_052",
+      "title": "Parallel Line Angles",
+      "content": "Alternate and corresponding angles are equal; co-interior angles sum to 180°.",
+      "detailedExplanation": "When a transversal crosses parallel lines, key equalities appear. Alternate = 'Z-shape', corresponding = 'F-shape', co-interior = 'C-shape'.",
+      "examTip": "Mark Z, F, and C shapes quickly to spot relationships.",
+      "exercise": "If alternate angle is 70°, find the corresponding angle.",
+      "exerciseAnswer": "70°",
+      "keyTakeaway": "Identify parallel lines early — they unlock equal angle shortcuts."
+    },
+    {
+      "id": "math_concept_053",
+      "title": "Polygon Angle Sums",
+      "content": "Sum of interior angles = (n - 2) × 180°; exterior angle of regular polygon = 360°/n.",
+      "detailedExplanation": "Polygons divide into (n-2) triangles. Regular polygons have equal angles and sides.",
+      "examTip": "Exterior angle is always easier to compute than interior.",
+      "exercise": "Find interior angle of a regular octagon.",
+      "exerciseAnswer": "Exterior: 360°/8 = 45° → Interior = 180° - 45° = 135°.",
+      "keyTakeaway": "Use exterior angles for faster calculations."
+    },
+    {
+      "id": "math_concept_054",
+      "title": "Core Circle Theorems",
+      "content": "Angle in a semicircle is 90°, angles in same segment equal, opposite angles in a cyclic quadrilateral sum to 180°.",
+      "detailedExplanation": "These are the backbone of circle geometry. Any angle subtending a diameter is automatically right-angled. Cyclic quadrilaterals lie on a full circle.",
+      "examTip": "If you see a diameter — think 90° immediately.",
+      "exercise": "If two angles subtend the same chord AB, and one is 50°, find the other.",
+      "exerciseAnswer": "50°",
+      "keyTakeaway": "Same chord → same angle."
+    },
+    {
+      "id": "math_concept_055",
+      "title": "Tangents & Radius Theorem",
+      "content": "A tangent to a circle is perpendicular to the radius at the point of contact.",
+      "detailedExplanation": "This forms a right angle, often used to find missing angles or in triangle-circle hybrids.",
+      "examTip": "Mark the 90° immediately where tangent touches the circle.",
+      "exercise": "Find angle between radius and tangent.",
+      "exerciseAnswer": "90°",
+      "keyTakeaway": "Always mark the right angle where tangent touches circle."
+    },
+        {
+      "id": "math_concept_056",
+      "title": "Exterior Angle Theorem",
+      "content": "The exterior angle of a triangle equals the sum of the two opposite interior angles.",
+      "detailedExplanation": "When you extend one side of a triangle, the exterior angle formed equals the sum of the two interior angles that are not adjacent to it. This is often quicker than finding all interior angles separately.",
+      "examTip": "Use exterior angle theorem as a shortcut - it's faster than solving for all angles individually.",
+      "exercise": "Triangle has interior angles 50° and 60°. Find the exterior angle adjacent to the third angle.",
+      "exerciseAnswer": "Exterior angle = 50° + 60° = 110°",
+      "keyTakeaway": "Exterior angle = sum of two opposite interior angles."
+    },
+    {
+      "id": "math_concept_057",
+      "title": "Angle at Center vs. Angle at Circumference",
+      "content": "Angle at the center is twice the angle at the circumference subtended by the same arc.",
+      "detailedExplanation": "When both angles subtend the same chord/arc, the angle at the center is always double the angle at the circumference. This relationship is fundamental for solving many circle problems.",
+      "examTip": "Look for situations where both center and circumference angles are present - this theorem connects them.",
+      "exercise": "Angle at circumference is 35°. Find the corresponding angle at the center.",
+      "exerciseAnswer": "Angle at center = 2 × 35° = 70°",
+      "keyTakeaway": "Center angle = 2 × circumference angle (same arc)."
+    },
+    {
+      "id": "math_concept_058",
+      "title": "Alternate Segment Theorem",
+      "content": "Angle between tangent and chord equals angle in the alternate segment.",
+      "detailedExplanation": "Where a tangent touches a circle, the angle between the tangent and any chord through that point equals the angle in the opposite segment of the circle. This creates equal angles that aren't immediately obvious.",
+      "examTip": "When you see a tangent, immediately check for alternate segment angles - examiners love this theorem.",
+      "exercise": "Angle between tangent and chord is 40°. Find the angle in the alternate segment.",
+      "exerciseAnswer": "Angle in alternate segment = 40°",
+      "keyTakeaway": "Tangent-chord angle = angle in opposite segment."
+    },
+    {
+      "id": "math_concept_059",
+      "title": "Solving Complex Angle Problems",
+      "content": "Step-by-step approach to multi-theorem geometry problems.",
+      "detailedExplanation": "Start by labeling all known angles. Look for basic angle facts first (straight lines, triangles). Then apply parallel line rules if present. Finally use circle theorems. Work step by step, filling in angles as you go.",
+      "examTip": "Always work systematically - find one angle at a time and it will unlock others.",
+      "exercise": "In a cyclic quadrilateral, one angle is 80°. The opposite angle is 2x. Find x.",
+      "exerciseAnswer": "80° + 2x = 180° → 2x = 100° → x = 50°",
+      "keyTakeaway": "Systematic angle-chasing solves even complex problems."
+    },
+    {
+      "id": "math_concept_060",
+      "title": "Regular Polygon Angle Properties",
+      "content": "All interior angles equal in regular polygons; exterior angles always sum to 360°.",
+      "detailedExplanation": "In regular polygons, interior angles = [(n-2)×180°]/n. Exterior angles = 360°/n. The sum of exterior angles is always 360° regardless of polygon type.",
+      "examTip": "For regular polygons, use exterior angles - they're easier to work with and always divide 360° evenly.",
+      "exercise": "Find interior angle of a regular pentagon.",
+      "exerciseAnswer": "Exterior = 360°/5 = 72° → Interior = 180° - 72° = 108°",
+      "keyTakeaway": "Exterior angles of any polygon always sum to 360°."
+    }
+  ],
+
+  "cards": [
+    {
+      "id": "math_card_051",
+      "keypoint": "Vertically opposite angles are equal",
+      "mnemonic": "X makes twins",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+      "quiz": {
+        "question": "Opposite angles formed by intersecting lines are:",
+        "options": ["Equal", "90°", "Supplementary", "180°"],
+        "answer": "Equal",
+        "explanation": "They are vertically opposite angles."
+      }
+    },
+    {
+      "id": "math_card_052",
+      "keypoint": "Alternate & corresponding angles are equal",
+      "mnemonic": "Z & F = Same",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "If corresponding angle is 120°, alternate angle is:",
+        "options": ["120°", "60°", "240°", "90°"],
+        "answer": "120°",
+        "explanation": "Corresponding = alternate = equal."
+      }
+    },
+    {
+      "id": "math_card_053",
+      "keypoint": "Angle in semicircle = 90°",
+      "mnemonic": "Diameter = right angle",
+      "examFocus": {"JAMB": "High", "WAEC": "Medium", "GCE": "High"},
+      "quiz": {
+        "question": "Angle in a semicircle is always:",
+        "options": ["180°", "90°", "45°", "270°"],
+        "answer": "90°",
+        "explanation": "A diameter subtends a right angle."
+      }
+    },
+    {
+      "id": "math_card_054",
+      "keypoint": "Cyclic quadrilateral opposite angles = 180°",
+      "mnemonic": "Circle + Quad = 180 pairs",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "In a cyclic quadrilateral, opposite angles:",
+        "options": ["Are equal", "Sum to 90°", "Sum to 180°", "Have no relationship"],
+        "answer": "Sum to 180°",
+        "explanation": "This is a key circle theorem."
+      }
+    },
+    {
+      "id": "math_card_055",
+      "keypoint": "Tangent is perpendicular to radius",
+      "mnemonic": "Touch = 90°",
+      "examFocus": {"JAMB": "Medium", "WAEC": "Medium", "GCE": "High"},
+      "quiz": {
+        "question": "A radius meets a tangent at an angle of:",
+        "options": ["45°", "60°", "90°", "180°"],
+        "answer": "90°",
+        "explanation": "Tangent-radius theorem."
+      }
+    },
+        {
+      "id": "math_card_056",
+      "keypoint": "Exterior angle = sum of opposite interior angles",
+      "mnemonic": "Outside = inside + inside",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "If two interior angles are 40° and 70°, exterior angle is:",
+        "options": ["110°", "70°", "40°", "180°"],
+        "answer": "110°",
+        "explanation": "Exterior angle = 40° + 70° = 110°"
+      }
+    },
+    {
+      "id": "math_card_057",
+      "keypoint": "Angle at center = 2 × angle at circumference",
+      "mnemonic": "Center doubles circumference",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "If circumference angle is 30°, center angle is:",
+        "options": ["15°", "30°", "60°", "90°"],
+        "answer": "60°",
+        "explanation": "Center angle = 2 × 30° = 60°"
+      }
+    },
+    {
+      "id": "math_card_058",
+      "keypoint": "Alternate segment angles are equal",
+      "mnemonic": "Tangent-chord = opposite segment",
+      "examFocus": {"JAMB": "Medium", "WAEC": "Medium", "GCE": "High"},
+      "quiz": {
+        "question": "Angle between tangent and chord equals angle in:",
+        "options": ["Adjacent segment", "Alternate segment", "Center", "Semicircle"],
+        "answer": "Alternate segment",
+        "explanation": "Alternate segment theorem"
+      }
+    },
+    {
+      "id": "math_card_059",
+      "keypoint": "Sum of exterior angles always 360°",
+      "mnemonic": "Exteriors complete the circle",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+      "quiz": {
+        "question": "Sum of exterior angles of any polygon is:",
+        "options": ["180°", "360°", "540°", "Depends on sides"],
+        "answer": "360°",
+        "explanation": "Always 360° regardless of number of sides"
+      }
+    },
+    {
+      "id": "math_card_060",
+      "keypoint": "Work systematically in complex problems",
+      "mnemonic": "One angle leads to another",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Best approach for multi-step angle problems:",
+        "options": ["Guess and check", "Work step by step", "Use calculator", "Skip it"],
+        "answer": "Work step by step",
+        "explanation": "Systematic angle-chasing reveals the solution"
+      }
+    }
+  ],
+
+  "jambPracticeQuestions": [
+    {
+      "id": "math_jamb_026",
+      "question": "If one angle of a triangle is 40° and another is 75°, find the third angle.",
+      "options": ["65°", "75°", "105°", "40°"],
+      "answer": "65°",
+      "explanation": "Sum = 180° → 180 - (40 + 75) = 65°",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_027",
+      "question": "Alternate angles between two parallel lines are:",
+      "options": ["Complementary", "Equal", "Sum to 90°", "Sum to 180°"],
+      "answer": "Equal",
+      "explanation": "Alternate angles form a Z-shape.",
+      "difficulty": "Easy",
+      "exams": ["WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_028",
+      "question": "In a cyclic quadrilateral, one angle is 112°. Find its opposite angle.",
+      "options": ["68°", "112°", "48°", "90°"],
+      "answer": "68°",
+      "explanation": "Opposite angles sum to 180° → 180 - 112 = 68°",
+      "difficulty": "Medium",
+      "exams": ["JAMB", "WAEC"]
+    },
+    {
+      "id": "math_jamb_029",
+      "question": "Angle in a semicircle is:",
+      "options": ["Always 90°", "Always 180°", "Variable", "Always 45°"],
+      "answer": "Always 90°",
+      "explanation": "A diameter subtends a right-angle at the circumference.",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "GCE"]
+    },
+    {
+      "id": "math_jamb_030",
+      "question": "A chord AB subtends an angle of 36° at a point on the circle. Another point on the same segment subtends:",
+      "options": ["18°", "36°", "72°", "144°"],
+      "answer": "36°",
+      "explanation": "Angles in same segment are equal.",
+      "difficulty": "Medium",
+      "exams": ["WAEC", "GCE"]
+    }
+  ]
+}

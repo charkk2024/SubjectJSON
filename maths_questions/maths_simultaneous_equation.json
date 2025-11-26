@@ -1,0 +1,318 @@
+{
+  "id": "math_topic_002",
+  "title": "Simultaneous Equations (Linear–Linear & Linear–Quadratic)",
+  "slug": "simultaneous-equations",
+  "description": "Techniques for solving pairs of simultaneous equations involving two linear equations or one linear and one quadratic equation. Includes substitution, elimination, comparison, and graphical interpretation.",
+  "subject": "mathematics",
+  "exams": ["JAMB", "WAEC", "GCE"],
+  "priority": "high",
+  "estimatedQuestions": {
+    "JAMB": "4-7 questions",
+    "WAEC": "6-10 questions",
+    "GCE": "5-9 questions"
+  },
+  "topic": "simultaneous_equations",
+
+  "learningObjectives": [
+    "Solve simultaneous equations using the elimination method",
+    "Solve simultaneous equations using substitution",
+    "Recognize when equations should be rearranged for easier solving",
+    "Solve linear–quadratic simultaneous equations by substituting the linear expression into the quadratic",
+    "Identify number of solutions using algebraic reasoning (one, two, or none)",
+    "Interpret solutions graphically as intersection points of curves"
+  ],
+
+  "keyFormulas": [
+    "Elimination principle: Add or subtract equations to eliminate a variable",
+    "Substitution principle: Express one variable in terms of the other and substitute",
+    "Quadratic expression: ax^2 + bx + c = 0",
+    "Quadratic formula: x = (-b ± √(b² - 4ac)) / (2a)",
+    "Discriminant: Δ = b² - 4ac (two, one, or no real solutions)",
+    "Graph intersection rule: Solutions occur where y₁ = y₂"
+  ],
+
+  "commonExamMistakes": [
+    "Changing signs incorrectly during elimination steps",
+    "Substitution errors when distributing or expanding brackets",
+    "Forgetting that quadratic systems can produce TWO solutions",
+    "Failing to check that solutions satisfy BOTH equations",
+    "Misb handling negative signs when solving for a subject",
+    "Not simplifying equations before eliminating variables",
+    "Assuming parallel lines have solutions (they do not)"
+  ],
+
+  "conceptCards": [
+    {
+      "id": "math_concept_011",
+      "title": "Elimination Method",
+      "content": "A technique where you add or subtract equations to remove one variable.",
+      "detailedExplanation": "Multiply one or both equations so that coefficients of a variable become equal and opposite. Add/subtract them to eliminate that variable, then solve for the other.",
+      "examTip": "Always line up x-terms, y-terms, and constants before eliminating.",
+      "exercise": "Solve: 2x + 3y = 12 and 4x - 3y = 6",
+      "exerciseAnswer": "Add: (2x+3y)+(4x-3y)=18 → 6x=18 → x=3; substitute: 2(3)+3y=12 → y=2",
+      "keyTakeaway": "Elimination is fastest when coefficients match or are easy to match."
+    },
+    {
+      "id": "math_concept_012",
+      "title": "Substitution Method",
+      "content": "Solve one equation for a variable, then substitute into the other equation.",
+      "detailedExplanation": "If y = expression, plug it into the second equation to obtain one-variable equation. Best used when one equation is already isolated.",
+      "examTip": "Simplify substituted expressions carefully to avoid algebra mistakes.",
+      "exercise": "Solve: y = 2x + 1 and x + y = 7",
+      "exerciseAnswer": "x + (2x + 1) = 7 → 3x = 6 → x = 2; then y = 5",
+      "keyTakeaway": "Substitution is ideal when one variable is already isolated."
+    },
+    {
+      "id": "math_concept_013",
+      "title": "Linear–Quadratic Systems",
+      "content": "One equation is linear, the other quadratic. Solutions correspond to intersection points of a line and a curve.",
+      "detailedExplanation": "Rewrite the linear equation in terms of one variable, then substitute into the quadratic. This produces a quadratic equation that may have 0, 1, or 2 solutions.",
+      "examTip": "Expect up to TWO valid solutions — always solve both roots.",
+      "exercise": "Given y = x + 1 and y = x² + 1, solve.",
+      "exerciseAnswer": "x + 1 = x² + 1 → x² - x = 0 → x(x-1)=0 → x=0 or x=1; y=1 or 2.",
+      "keyTakeaway": "Linear–quadratic systems often produce two intersection points."
+    },
+    {
+      "id": "math_concept_014",
+      "title": "Using the Quadratic Formula",
+      "content": "Useful when substitution leads to a messy quadratic.",
+      "detailedExplanation": "After substituting the linear equation into the quadratic, rearrange into ax² + bx + c = 0 and apply the quadratic formula.",
+      "examTip": "Check discriminant Δ to know how many solutions to expect.",
+      "exercise": "Solve x² - 4x + 3 = 0",
+      "exerciseAnswer": "x = [4 ± √(16 - 12)]/2 = (4 ±2)/2 → x = 3 or x = 1",
+      "keyTakeaway": "Quadratic formula handles any solvable quadratic cleanly."
+    },
+    {
+      "id": "math_concept_015",
+      "title": "Checking Valid Solutions",
+      "content": "A solution must satisfy BOTH equations — especially true for quadratic systems.",
+      "detailedExplanation": "After solving for x and y, plug into both equations to confirm correctness. Some roots may solve only one equation.",
+      "examTip": "Always check! JAMB loves solutions that look right but don’t satisfy both equations.",
+      "exercise": "Check if (x, y) = (2, 3) satisfies x + y = 5 and xy = 6",
+      "exerciseAnswer": "2+3=5 ✓, 2×3 = 6 ✓ → valid solution.",
+      "keyTakeaway": "Validation prevents selecting extraneous or mistaken solutions."
+    },
+        {
+      "id": "math_concept_016",
+      "title": "Graphical Interpretation of Solutions",
+      "content": "Understanding what solutions represent on a graph and how to predict the number of solutions.",
+      "detailedExplanation": "For linear-linear systems: intersecting lines = one solution, parallel lines = no solution, same line = infinite solutions. For linear-quadratic: line can intersect parabola at 0, 1 (tangent), or 2 points. The discriminant from the resulting quadratic tells you how many intersection points.",
+      "examTip": "Sketch mentally: if slopes are equal in linear systems, check if they're parallel; for linear-quadratic, the line's slope determines how many intersections.",
+      "exercise": "How many solutions for y = 2x + 1 and y = 2x - 3?",
+      "exerciseAnswer": "Zero solutions - parallel lines (same slope, different intercepts)",
+      "keyTakeaway": "Graphical thinking helps predict solution count before solving algebraically."
+    },
+    {
+      "id": "math_concept_017",
+      "title": "Word Problems with Two Variables",
+      "content": "Translating real-world scenarios into simultaneous equations and solving.",
+      "detailedExplanation": "Identify two unknowns and create two equations from the problem statements. Common types: cost problems (2 items, total cost), age problems, number problems (sum and difference), mixture problems.",
+      "examTip": "Clearly define variables first. Look for two distinct relationships in the problem text.",
+      "exercise": "Tickets cost $5 for children, $8 for adults. Total 20 tickets sold for $130. Find numbers of each.",
+      "exerciseAnswer": "Let c = children, a = adults. c + a = 20 and 5c + 8a = 130. Solve: c = 10, a = 10",
+      "keyTakeaway": "Word problems require translating English into mathematical equations before solving."
+    },
+    {
+      "id": "math_concept_018",
+      "title": "Fractional and Decimal Coefficients",
+      "content": "Solving systems with fractions or decimals by clearing denominators or multiplying appropriately.",
+      "detailedExplanation": "Multiply entire equations by the LCM of denominators to eliminate fractions. For decimals, multiply by power of 10 to clear decimal places. This simplifies to integer coefficients for easier elimination/substitution.",
+      "examTip": "Always clear fractions first - it makes elimination much cleaner.",
+      "exercise": "Solve: (1/2)x + (1/3)y = 4 and (1/4)x - y = 1",
+      "exerciseAnswer": "Multiply first by 6: 3x + 2y = 24; second by 4: x - 4y = 4. Solve: x = 8, y = 0",
+      "keyTakeaway": "Clear fractions early to work with simpler integer coefficients."
+    },
+    {
+      "id": "math_concept_019",
+      "title": "Three Equation Systems (Introduction)",
+      "content": "Basic approach to systems with three variables and three equations.",
+      "detailedExplanation": "Use elimination to reduce three equations to two equations with two variables. Solve the smaller system, then back-substitute. Focus on eliminating the same variable from different pairs of equations.",
+      "examTip": "In exams, three-variable systems are rare but if they appear, they're usually designed to simplify nicely.",
+      "exercise": "Solve: x + y + z = 6, x - y + z = 2, 2x + y - z = 1",
+      "exerciseAnswer": "Add first two: 2x + 2z = 8 → x + z = 4; subtract second from first: 2y = 4 → y = 2; then x = 3, z = 1",
+      "keyTakeaway": "Reduce three equations to two by strategic elimination before solving."
+    },
+    {
+      "id": "math_concept_020",
+      "title": "Special Cases: No Solution and Infinite Solutions",
+      "content": "Recognizing when systems have no solutions (inconsistent) or infinitely many solutions (dependent).",
+      "detailedExplanation": "No solution: equations represent parallel lines (same slope, different intercepts). Infinite solutions: equations are multiples of each other (same line). For linear-quadratic: no solution when discriminant < 0; one solution when discriminant = 0 (tangent).",
+      "examTip": "If during elimination both variables cancel and you get a false statement (like 0=5), it's no solution. If you get a true statement (like 0=0), infinite solutions.",
+      "exercise": "How many solutions: 2x + 3y = 7 and 4x + 6y = 10?",
+      "exerciseAnswer": "No solution - second equation is double the first except constant term: 2(2x+3y=7) gives 4x+6y=14, but we have 4x+6y=10 → contradiction",
+      "keyTakeaway": "Watch for contradictions or identities during solving to identify special cases."
+    }
+  ],
+
+  "cards": [
+    {
+      "id": "math_card_011",
+      "keypoint": "Eliminate a variable by adding/subtracting equations",
+      "mnemonic": "Match → Cancel → Solve",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Which method eliminates a variable?",
+        "options": ["Substitution", "Elimination", "Graphing", "Factoring"],
+        "answer": "Elimination",
+        "explanation": "Elimination removes one variable through addition/subtraction."
+      }
+    },
+    {
+      "id": "math_card_012",
+      "keypoint": "Isolate first, substitute second",
+      "mnemonic": "Solve one → plug into other",
+      "examFocus": {"JAMB": "High", "WAEC": "Medium", "GCE": "High"},
+      "quiz": {
+        "question": "Given y = 3x - 2, what is the next step to solve the system?",
+        "options": ["Plug into second equation", "Differentiate", "Take logs", "Add constants"],
+        "answer": "Plug into second equation",
+        "explanation": "Substitution starts by replacing y in the other equation."
+      }
+    },
+    {
+      "id": "math_card_013",
+      "keypoint": "Linear–Quadratic systems may have two solutions",
+      "mnemonic": "Line meets curve twice",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+      "quiz": {
+        "question": "How many solutions can a linear–quadratic system have?",
+        "options": ["0", "1", "2", "0, 1, or 2"],
+        "answer": "0, 1, or 2",
+        "explanation": "Depends on whether the line intersects the curve."
+      }
+    },
+    {
+      "id": "math_card_014",
+      "keypoint": "Quadratic formula solves any quadratic",
+      "mnemonic": "b² - 4ac decides fate",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "What does the discriminant determine?",
+        "options": ["Degree", "Number of solutions", "Slope", "Domain"],
+        "answer": "Number of solutions",
+        "explanation": "Δ tells whether the quadratic has 0, 1, or 2 real roots."
+      }
+    },
+    {
+      "id": "math_card_015",
+      "keypoint": "Solution must satisfy BOTH equations",
+      "mnemonic": "Double-check or fail",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Why must solutions be checked?",
+        "options": ["Some roots are extraneous", "To get good handwriting", "Graphs are hard", "Because examiner said so"],
+        "answer": "Some roots are extraneous",
+        "explanation": "Especially in quadratic systems, some roots appear but don't satisfy both equations."
+      }
+    },
+        {
+      "id": "math_card_016",
+      "keypoint": "Parallel lines = no solution",
+      "mnemonic": "Same slope, different intercept → never meet",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "Medium"},
+      "quiz": {
+        "question": "When do two linear equations have no solution?",
+        "options": ["Same slope, different intercept", "Different slope", "Same intercept", "Both positive slopes"],
+        "answer": "Same slope, different intercept",
+        "explanation": "Parallel lines have equal slopes but different y-intercepts, so they never intersect."
+      }
+    },
+    {
+      "id": "math_card_017",
+      "keypoint": "Same line = infinite solutions",
+      "mnemonic": "Identical equations → everywhere intersects",
+      "examFocus": {"JAMB": "Medium", "WAEC": "Medium", "GCE": "Medium"},
+      "quiz": {
+        "question": "What does it mean if one equation is a multiple of the other?",
+        "options": ["No solution", "One solution", "Infinite solutions", "Two solutions"],
+        "answer": "Infinite solutions",
+        "explanation": "The equations represent the same line, so every point on the line is a solution."
+      }
+    },
+    {
+      "id": "math_card_018",
+      "keypoint": "Clear fractions first",
+      "mnemonic": "Multiply through by LCD",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "What should you do first with (1/2)x + (1/3)y = 4?",
+        "options": ["Solve for x", "Multiply by 6", "Graph it", "Substitute"],
+        "answer": "Multiply by 6",
+        "explanation": "Multiply by LCM of denominators (6) to eliminate fractions: 3x + 2y = 24"
+      }
+    },
+    {
+      "id": "math_card_019",
+      "keypoint": "Define variables for word problems",
+      "mnemonic": "Let x = ..., y = ... first",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "What's the first step in solving word problems?",
+        "options": ["Define variables", "Start eliminating", "Guess numbers", "Draw graph"],
+        "answer": "Define variables",
+        "explanation": "Clearly state what each variable represents before writing equations."
+      }
+    },
+    {
+      "id": "math_card_020",
+      "keypoint": "Check BOTH original equations",
+      "mnemonic": "Validate in both, not just one",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Why check solutions in both equations?",
+        "options": ["Extraneous solutions possible", "For fun", "Teacher requires it", "Makes answer longer"],
+        "answer": "Extraneous solutions possible",
+        "explanation": "Especially with quadratics, some solutions might satisfy only one equation."
+      }
+    }
+  ],
+  "jambPracticeQuestions": [
+  {
+    "id": "math_jamb_006",
+    "question": "Solve: x + y = 10 and x - y = 2",
+    "options": ["x=6, y=4", "x=4, y=6", "x=12, y=-2", "x=5, y=5"],
+    "answer": "x=6, y=4",
+    "explanation": "Add equations: 2x = 12 → x=6; substitute → y=4.",
+    "difficulty": "Easy",
+    "exams": ["JAMB", "WAEC"]
+  },
+  {
+    "id": "math_jamb_007",
+    "question": "Solve using substitution: y = 2x + 3 and 3x + y = 18",
+    "options": ["x=3, y=9", "x=4, y=11", "x=5, y=13", "x=2, y=7"],
+    "answer": "x=3, y=9",
+    "explanation": "Substitute: 3x + (2x+3)=18 → 5x=15 → x=3; y=9.",
+    "difficulty": "Medium",
+    "exams": ["JAMB", "GCE"]
+  },
+  {
+    "id": "math_jamb_008",
+    "question": "Solve the linear–quadratic system: y = x + 1 and y = x^2 + 4",
+    "options": ["x=2 or -1", "x=1 or 2", "No real solution", "x=3 only"],
+    "answer": "No real solution",
+    "explanation": "x + 1 = x² + 4 → x² - x + 3 = 0; Δ = (-1)² - 12 = -11 → no real solution.",
+    "difficulty": "Medium",
+    "exams": ["WAEC", "GCE"]
+  },
+  {
+    "id": "math_jamb_009",
+    "question": "If 2x - y = 5 and 4x + y = 19, find y.",
+    "options": ["3", "5", "7", "9"],
+    "answer": "3",
+    "explanation": "Add: 6x=24 → x=4; substitute: 2(4)-y=5 → 8 - y=5 → y=3.",
+    "difficulty": "Easy",
+    "exams": ["JAMB", "WAEC"]
+  },
+  {
+    "id": "math_jamb_010",
+    "question": "How many solutions can a linear–quadratic system have?",
+    "options": ["1 only", "2 only", "0 or 1 only", "0, 1, or 2"],
+    "answer": "0, 1, or 2",
+    "explanation": "Depends on whether the line intersects the parabola.",
+    "difficulty": "Easy",
+    "exams": ["JAMB", "GCE"]
+  }
+]
+
+
+}

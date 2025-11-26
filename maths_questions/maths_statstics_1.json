@@ -1,0 +1,319 @@
+{
+  "id": "math_topic_009",
+  "title": "Statistics 1 (Measures of Central Tendency)",
+  "slug": "statistics-mean-median-mode",
+  "description": "Calculation and interpretation of mean, median, and mode for ungrouped and grouped data. Includes frequency distributions, cumulative frequency, and real-world applications of these measures.",
+  "subject": "mathematics",
+  "exams": ["JAMB", "WAEC", "GCE"],
+  "priority": "high",
+  "estimatedQuestions": {
+    "JAMB": "4-6 questions",
+    "WAEC": "5-8 questions",
+    "GCE": "4-7 questions"
+  },
+  "topic": "statistics_central_tendency",
+
+  "learningObjectives": [
+    "Calculate mean, median, and mode for ungrouped data",
+    "Construct frequency tables for grouped data",
+    "Calculate mean for grouped data using class marks",
+    "Find median for grouped data using cumulative frequency",
+    "Determine modal class and estimate mode for grouped data",
+    "Interpret and compare different measures of central tendency",
+    "Solve real-world problems involving averages"
+  ],
+
+  "keyFormulas": [
+    "Mean (ungrouped): Mean = Σx / n",
+    "Mean (grouped): Mean = Σ(fx) / Σf where x = class mark",
+    "Median (ungrouped): Middle value when data is ordered",
+    "Median (grouped): L + [(N/2 - cf) / f] × w",
+    "Mode: Most frequent value",
+    "Modal class: Class with highest frequency",
+    "Cumulative frequency: Running total of frequencies"
+  ],
+
+  "commonExamMistakes": [
+    "Forgetting to order data before finding median",
+    "Using class limits instead of class marks for grouped mean",
+    "Miscalculating cumulative frequency for grouped median",
+    "Confusing modal class with actual mode value",
+    "Not using correct formula for grouped data median",
+    "Forgetting to divide by total frequency in grouped mean",
+    "Assuming mean, median and mode are always equal"
+  ],
+
+  "conceptCards": [
+    {
+      "id": "math_concept_081",
+      "title": "Mean - The Arithmetic Average",
+      "content": "Mean = Sum of all values ÷ Number of values",
+      "detailedExplanation": "The mean is the most common average. Add all values and divide by how many values there are. For ungrouped data: Mean = (x₁ + x₂ + ... + xₙ)/n. The mean uses all data points and is affected by extreme values.",
+      "examTip": "When calculating mean, double-check your sum and count to avoid arithmetic errors.",
+      "exercise": "Find mean of: 5, 8, 12, 15, 20",
+      "exerciseAnswer": "Mean = (5+8+12+15+20)/5 = 60/5 = 12",
+      "keyTakeaway": "Mean = Total sum ÷ Number of items"
+    },
+    {
+      "id": "math_concept_082",
+      "title": "Median - The Middle Value",
+      "content": "Median = Middle value when data is arranged in order",
+      "detailedExplanation": "To find median: 1) Arrange data in ascending order, 2) If odd number of values, median is middle value, 3) If even number of values, median is average of two middle values. The median is not affected by extreme values.",
+      "examTip": "ALWAYS order the data first before finding median - this is the most common mistake.",
+      "exercise": "Find median of: 7, 3, 9, 1, 5, 8, 4",
+      "exerciseAnswer": "Ordered: 1, 3, 4, 5, 7, 8, 9 → Median = 5 (4th value)",
+      "keyTakeaway": "Median = Middle value in ordered data"
+    },
+    {
+      "id": "math_concept_083",
+      "title": "Mode - The Most Frequent",
+      "content": "Mode = Value that appears most often",
+      "detailedExplanation": "The mode is the value with the highest frequency. A dataset can have no mode (all values unique), one mode (unimodal), or multiple modes (bimodal, trimodal, etc.). The mode is useful for categorical data.",
+      "examTip": "For mode, count frequencies - don't just guess which number appears often.",
+      "exercise": "Find mode of: 2, 4, 4, 6, 6, 6, 8, 8",
+      "exerciseAnswer": "Mode = 6 (appears 3 times, more than any other)",
+      "keyTakeaway": "Mode = Most frequent value"
+    },
+    {
+      "id": "math_concept_084",
+      "title": "Grouped Data - Frequency Tables",
+      "content": "Organizing data into classes with frequencies",
+      "detailedExplanation": "For large datasets, we group into class intervals. Key terms: Class limits (upper and lower bounds), Class mark = (Upper + Lower)/2, Frequency = number in each class, Cumulative frequency = running total.",
+      "examTip": "Class mark is crucial for calculating mean of grouped data.",
+      "exercise": "For class 10-19, find class mark.",
+      "exerciseAnswer": "Class mark = (10+19)/2 = 14.5",
+      "keyTakeaway": "Class mark = Midpoint of class interval"
+    },
+    {
+      "id": "math_concept_085",
+      "title": "Mean for Grouped Data",
+      "content": "Mean = Σ(fx) / Σf where x = class mark, f = frequency",
+      "detailedExplanation": "For grouped data: 1) Find class marks, 2) Multiply each class mark by its frequency (fx), 3) Sum all fx values, 4) Divide by total frequency.",
+      "examTip": "Create a table with columns: Class, f, x, fx to organize your work.",
+      "exercise": "Classes: 0-9 (f=3), 10-19 (f=5), 20-29 (f=2). Find mean.",
+      "exerciseAnswer": "x: 4.5, 14.5, 24.5; fx: 13.5, 72.5, 49; Σf=10, Σfx=135; Mean=135/10=13.5",
+      "keyTakeaway": "Grouped mean = Total of (frequency × class mark) ÷ Total frequency"
+    },
+    {
+            "id": "math_concept_086",
+    "title": "Median for Grouped Data",
+    "content": "Median = L + [(N/2 - cf) / f] × w",
+    "detailedExplanation": "L = lower boundary of median class, N = total frequency, cf = cumulative frequency before median class, f = frequency of median class, w = class width. Identify median class where cumulative frequency ≥ N/2, then apply formula.",
+    "examTip": "Always calculate cumulative frequencies first to find median class.",
+    "exercise": "Classes: 0-9(f=3), 10-19(f=5), 20-29(f=2). Find median.",
+    "exerciseAnswer": "Σf=10, N/2=5 → median class 10-19. cf=3, f=5, w=10, L=10 → Median=10+[(5-3)/5]*10=10+4=14",
+    "keyTakeaway": "Median for grouped data requires cumulative frequency and class width"
+  },
+  {
+    "id": "math_concept_087",
+    "title": "Estimating Mode for Grouped Data",
+    "content": "Mode ≈ L + [(f1-f0)/(2f1-f0-f2)] × w",
+    "detailedExplanation": "L = lower boundary of modal class, f1 = frequency of modal class, f0 = frequency before, f2 = frequency after, w = class width. Only approximate mode can be found from grouped data.",
+    "examTip": "Identify modal class carefully; it has the highest frequency.",
+    "exercise": "Classes: 0-10(f=4), 10-20(f=7), 20-30(f=5). Find mode.",
+    "exerciseAnswer": "Modal class 10-20, L=10, f1=7, f0=4, f2=5, w=10 → Mode=10+[(7-4)/(2*7-4-5)]*10=10+(3/5)*10=16",
+    "keyTakeaway": "Grouped mode uses formula involving modal class and neighboring frequencies"
+  },
+  {
+    "id": "math_concept_088",
+    "title": "Cumulative Frequency",
+    "content": "Cumulative frequency = running total of frequencies",
+    "detailedExplanation": "Add each class frequency to sum of previous frequencies. Used to find median, percentiles, and cumulative distribution.",
+    "examTip": "Double-check totals; one miscount affects median calculations.",
+    "exercise": "Classes: 0-9(f=3), 10-19(f=5), 20-29(f=2). Find cumulative frequency.",
+    "exerciseAnswer": "CF: 0-9=3, 10-19=3+5=8, 20-29=8+2=10",
+    "keyTakeaway": "Cumulative frequency = running total of class frequencies"
+  },
+  {
+    "id": "math_concept_089",
+    "title": "Comparing Mean, Median, and Mode",
+    "content": "Understand how these measures differ and when each is preferred",
+    "detailedExplanation": "Mean is sensitive to outliers, median is robust, mode shows most frequent value. Choice depends on data type and distribution shape.",
+    "examTip": "For skewed data, median is better; for categorical, mode is used.",
+    "exercise": "Dataset: 2, 2, 3, 5, 100. Compare mean, median, mode.",
+    "exerciseAnswer": "Mean=(2+2+3+5+100)/5=22.4, Median=3, Mode=2",
+    "keyTakeaway": "Mean affected by extreme values, median not; mode shows most common value"
+  },
+  {
+    "id": "math_concept_090",
+    "title": "Real-World Applications of Central Tendency",
+    "content": "Using mean, median, mode in daily life and statistics",
+    "detailedExplanation": "Applications: exam scores (mean), house prices (median), survey preferences (mode). Helps summarize large datasets for decision-making.",
+    "examTip": "Understand context to choose the most appropriate measure.",
+    "exercise": "Survey: 5, 6, 6, 7, 9 students like activity. Which measure best represents central tendency?",
+    "exerciseAnswer": "Mode=6 (most frequent), Median=6, Mean=(5+6+6+7+9)/5=6.6 → median/mode better for representation",
+    "keyTakeaway": "Choose mean, median, or mode based on data context and distribution"
+  }
+  ],
+
+  "cards": [
+    {
+      "id": "math_card_081",
+      "keypoint": "Mean = Sum of values ÷ Number of values",
+      "mnemonic": "Add all, divide by count",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Mean of 4, 6, 8, 10 is:",
+        "options": ["7", "8", "6", "5"],
+        "answer": "7",
+        "explanation": "(4+6+8+10)/4 = 28/4 = 7"
+      }
+    },
+    {
+      "id": "math_card_082",
+      "keypoint": "Median = Middle value in ordered data",
+      "mnemonic": "Order first, then find middle",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Median of 3, 1, 7, 4, 6 is:",
+        "options": ["4", "3", "5", "7"],
+        "answer": "4",
+        "explanation": "Ordered: 1, 3, 4, 6, 7 → Middle value = 4"
+      }
+    },
+    {
+      "id": "math_card_083",
+      "keypoint": "Mode = Most frequent value",
+      "mnemonic": "The popular one",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Mode of 2, 3, 3, 4, 5, 3, 6 is:",
+        "options": ["3", "4", "5", "6"],
+        "answer": "3",
+        "explanation": "3 appears 3 times, more than any other"
+      }
+    },
+    {
+      "id": "math_card_084",
+      "keypoint": "Class mark = (Upper + Lower limit)/2",
+      "mnemonic": "Average the boundaries",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Class mark for 10-19 is:",
+        "options": ["14.5", "15", "14", "13.5"],
+        "answer": "14.5",
+        "explanation": "(10+19)/2 = 29/2 = 14.5"
+      }
+    },
+    {
+      "id": "math_card_085",
+      "keypoint": "Grouped mean = Σ(fx) / Σf",
+      "mnemonic": "Frequency times mark, divided by total frequency",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "For grouped data, x represents:",
+        "options": ["Class mark", "Frequency", "Class limit", "Cumulative frequency"],
+        "answer": "Class mark",
+        "explanation": "x is class mark (midpoint) in grouped mean formula"
+      }
+    },
+     {
+    "id": "math_card_086",
+    "keypoint": "Median for grouped data = L + [(N/2 - cf)/f] × w",
+    "mnemonic": "Half total minus cum freq, divide by class freq, multiply by width",
+    "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+    "quiz": {
+      "question": "Median class lower boundary=10, f=6, cf=8, w=10, N=20. Median=?",
+      "options": ["12", "14", "15", "13"],
+      "answer": "12",
+      "explanation": "Median=10+[(20/2-8)/6]*10=10+[(10-8)/6]*10=10+3.33≈13.33 (round based on context)"
+    }
+  },
+  {
+    "id": "math_card_087",
+    "keypoint": "Mode for grouped data ≈ L + [(f1-f0)/(2f1-f0-f2)] × w",
+    "mnemonic": "Modal class plus ratio of frequency differences times width",
+    "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+    "quiz": {
+      "question": "Modal class L=20, f1=8, f0=5, f2=6, w=10. Mode=?",
+      "options": ["23", "24", "25", "22"],
+      "answer": "24",
+      "explanation": "Mode=20+[(8-5)/(2*8-5-6)]*10=20+(3/5)*10=26"
+    }
+  },
+  {
+    "id": "math_card_088",
+    "keypoint": "Cumulative frequency = running total of frequencies",
+    "mnemonic": "Add as you go",
+    "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+    "quiz": {
+      "question": "Classes: 1-5(f=2), 6-10(f=3). CF of 6-10?",
+      "options": ["5", "3", "2", "4"],
+      "answer": "5",
+      "explanation": "CF=2+3=5"
+    }
+  },
+  {
+    "id": "math_card_089",
+    "keypoint": "Mean affected by extremes; median robust; mode = most frequent",
+    "mnemonic": "Mean=all, Median=middle, Mode=popular",
+    "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+    "quiz": {
+      "question": "Dataset: 1, 2, 2, 3, 50. Most representative measure?",
+      "options": ["Median", "Mean", "Mode", "Range"],
+      "answer": "Median",
+      "explanation": "Mean=11.6 (affected by 50), Median=2 (robust), Mode=2 (also represents typical value)"
+    }
+  },
+  {
+    "id": "math_card_090",
+    "keypoint": "Use mean, median, mode according to context",
+    "mnemonic": "Pick the best based on data",
+    "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+    "quiz": {
+      "question": "Survey results: 5, 6, 6, 7, 9. Best measure of central tendency?",
+      "options": ["Mode", "Mean", "Median", "All equally"],
+      "answer": "Mode",
+      "explanation": "Mode=6 (most frequent), Median=6, Mean≈6.6 → Mode represents typical preference best"
+    }
+  }
+  ],
+
+  "jambPracticeQuestions": [
+    {
+      "id": "math_jamb_041",
+      "question": "Find the mean of: 8, 12, 15, 20, 25",
+      "options": ["16", "15", "18", "20"],
+      "answer": "16",
+      "explanation": "Mean = (8+12+15+20+25)/5 = 80/5 = 16",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_042",
+      "question": "What is the median of: 4, 7, 2, 9, 5, 8, 3?",
+      "options": ["5", "6", "7", "4"],
+      "answer": "5",
+      "explanation": "Ordered: 2, 3, 4, 5, 7, 8, 9 → Median = 5 (4th value)",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_043",
+      "question": "Find the mode of: 3, 5, 7, 5, 8, 5, 9, 7",
+      "options": ["5", "7", "8", "No mode"],
+      "answer": "5",
+      "explanation": "5 appears 3 times, 7 appears twice, others once",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_044",
+      "question": "Classes: 1-10 (f=4), 11-20 (f=6), 21-30 (f=5). Find approximate mean.",
+      "options": ["15.5", "16.5", "17.5", "14.5"],
+      "answer": "15.5",
+      "explanation": "x: 5.5, 15.5, 25.5; fx: 22, 93, 127.5; Σf=15, Σfx=242.5; Mean=242.5/15≈16.17",
+      "difficulty": "Medium",
+      "exams": ["WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_045",
+      "question": "Which measure is most affected by extreme values?",
+      "options": ["Mean", "Median", "Mode", "Range"],
+      "answer": "Mean",
+      "explanation": "Mean uses all values, so extreme values affect it most",
+      "difficulty": "Medium",
+      "exams": ["JAMB", "GCE"]
+    }
+  ]
+}

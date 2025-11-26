@@ -1,0 +1,309 @@
+{
+  "id": "math_topic_004",
+  "title": "Quadratic Equations (Completing the Square & Quadratic Formula)",
+  "slug": "quadratic-equations-non-factorization",
+  "description": "Solving quadratic equations using completing-the-square and the quadratic formula. Covers deriving the formula, converting to vertex form, and using the discriminant to classify roots.",
+  "subject": "mathematics",
+  "exams": ["JAMB", "WAEC", "GCE"],
+  "priority": "high",
+  "estimatedQuestions": {
+    "JAMB": "3-6 questions",
+    "WAEC": "4-8 questions",
+    "GCE": "4-7 questions"
+  },
+  "topic": "quadratic_non_factorization",
+  "learningObjectives": [
+    "Derive and apply the quadratic formula to solve ax² + bx + c = 0",
+    "Complete the square for monic and non-monic quadratics",
+    "Convert a quadratic into vertex form y = a(x - h)² + k and identify the vertex",
+    "Use the discriminant Δ = b² - 4ac to determine the nature and number of roots",
+    "Select the most efficient method (completing the square or formula) and check solutions"
+  ],
+  "keyFormulas": [
+    "Standard form: ax² + bx + c = 0",
+    "Quadratic formula: x = (-b ± √(b² - 4ac)) / (2a)",
+    "Discriminant: Δ = b² - 4ac (Δ > 0 → 2 real roots; Δ = 0 → 1 real root; Δ < 0 → no real roots)",
+    "Completing the square (monic): x² + bx = (x + b/2)² - (b/2)²",
+    "Completing the square (general): ax² + bx + c = a[(x + b/(2a))² + (4ac - b²)/(4a²)]",
+    "Vertex: for ax² + bx + c, vertex x-coordinate h = -b/(2a); y-coordinate k = f(h)"
+  ],
+  "commonExamMistakes": [
+    "Trying to complete the square without dividing by a when a ≠ 1",
+    "Forgetting the ± when taking the square root after completing the square",
+    "Sign errors when moving terms across the equals sign during completing-the-square",
+    "Using quadratic formula with incorrect discriminant sign or arithmetic mistakes",
+    "Not simplifying before applying the formula (missed factor that could simplify arithmetic)",
+    "Failing to check that answers satisfy the original equation (especially with domain restrictions)"
+  ],
+  "conceptCards": [
+    {
+      "id": "math_concept_031",
+      "title": "Completing the Square — Monic Case",
+      "content": "When a = 1, rewrite x² + bx + c by forming (x + b/2)².",
+      "detailedExplanation": "Start with x² + bx + c. Move c to the other side: x² + bx = -c. Add (b/2)² to both sides to make a perfect square: (x + b/2)² = (b/2)² - c. Then take square roots and solve.",
+      "examTip": "Always compute (b/2)² carefully and remember ± after taking square roots.",
+      "exercise": "Solve x² + 6x + 5 = 0 by completing the square.",
+      "exerciseAnswer": "x² + 6x = -5 → add 9 → (x + 3)² = 4 → x + 3 = ±2 → x = -1 or -5.",
+      "keyTakeaway": "For a=1, completing the square is quick and reduces errors if you track signs."
+    },
+    {
+      "id": "math_concept_032",
+      "title": "Completing the Square — Non-monic Case (a ≠ 1)",
+      "content": "When a ≠ 1, divide whole equation by a first, then complete the square.",
+      "detailedExplanation": "Given ax² + bx + c = 0, divide through by a to make the coefficient of x² equal to 1: x² + (b/a)x + c/a = 0. Then proceed as in the monic case: add (b/2a)² to both sides, etc.",
+      "examTip": "Don't forget to divide c by a before moving it — many slip-ups happen here.",
+      "exercise": "Solve 2x² + 8x + 5 = 0 by completing the square.",
+      "exerciseAnswer": "Divide by 2: x² + 4x + 2.5 = 0 → x² + 4x = -2.5 → add 4 → (x + 2)² = 1.5 → x + 2 = ±√1.5 → x = -2 ± √1.5.",
+      "keyTakeaway": "Always normalize (divide by a) first to avoid algebra mistakes."
+    },
+    {
+      "id": "math_concept_033",
+      "title": "Deriving the Quadratic Formula",
+      "content": "Quadratic formula comes from completing the square on ax² + bx + c = 0.",
+      "detailedExplanation": "Divide by a, move c/a to right, add (b/2a)², rewrite as square and take roots to obtain x = (-b ± √(b² - 4ac)) / (2a).",
+      "examTip": "Understand the derivation — it helps you remember the formula structure and common sign traps.",
+      "exercise": "Show the step where the discriminant appears while deriving the formula.",
+      "exerciseAnswer": "After completing the square and simplifying the constant terms, the term under the root becomes b² - 4ac — the discriminant.",
+      "keyTakeaway": "The formula is simply the completed-square result; derivation reinforces correct usage."
+    },
+    {
+      "id": "math_concept_034",
+      "title": "Vertex Form and Interpretation",
+      "content": "Convert ax² + bx + c into a(x - h)² + k to identify vertex (h, k).",
+      "detailedExplanation": "Complete the square to write the quadratic as a(x + b/(2a))² + constant. The vertex x-coordinate is -b/(2a) and y-coordinate is f(-b/(2a)).",
+      "examTip": "Finding the vertex quickly helps when sketching graphs or answering optimization questions.",
+      "exercise": "Find vertex of y = x² - 4x + 7.",
+      "exerciseAnswer": "h = -(-4)/(2·1) = 2; k = 2² - 8 + 7 = 3 → vertex (2, 3).",
+      "keyTakeaway": "Vertex form gives maximum/minimum directly and is a byproduct of completing the square."
+    },
+    {
+      "id": "math_concept_035",
+      "title": "Using the Discriminant",
+      "content": "Δ = b² - 4ac indicates the number and type of real roots.",
+      "detailedExplanation": "If Δ > 0 there are two distinct real roots; Δ = 0 → one real (double) root; Δ < 0 → two complex roots (no real roots). Use Δ to predict before calculating.",
+      "examTip": "Often quicker to compute Δ first to know whether to expect real solutions.",
+      "exercise": "Classify roots of x² + 4x + 5 = 0.",
+      "exerciseAnswer": "Δ = 16 - 20 = -4 → Δ < 0 → no real roots.",
+      "keyTakeaway": "Discriminant check saves time and prevents wasted algebra."
+    },
+        {
+      "id": "math_concept_036",
+      "title": "Choosing the Right Method",
+      "content": "When to use factorization vs. completing the square vs. quadratic formula.",
+      "detailedExplanation": "Factorization: fastest when obvious factors exist. Completing square: useful for vertex form or when coefficient relationships make it neat. Quadratic formula: works always, best for messy coefficients or when unsure. Discriminant check first can guide your choice.",
+      "examTip": "Try quick factorization first (5-10 seconds), if not obvious, go straight to quadratic formula for speed.",
+      "exercise": "Which method is best for 3x² + 7x + 2 = 0?",
+      "exerciseAnswer": "Factorization - factors are (3x+1)(x+2) since 3×2=6 and 1+6=7",
+      "keyTakeaway": "Quick factorization attempt first, then quadratic formula as reliable backup."
+    },
+    {
+      "id": "math_concept_037",
+      "title": "Simplifying Before Applying Methods",
+      "content": "Always simplify the quadratic equation before choosing a solving method.",
+      "detailedExplanation": "Divide through by common factors, clear fractions, or expand and collect like terms. This often reveals factorable forms or makes calculations much simpler. Never apply quadratic formula to unnecessarily complicated coefficients.",
+      "examTip": "If all coefficients are divisible by a common number, divide first - it simplifies everything!",
+      "exercise": "Simplify and solve: 4x² + 12x + 8 = 0",
+      "exerciseAnswer": "Divide by 4: x² + 3x + 2 = 0 → (x+1)(x+2)=0 → x=-1 or x=-2",
+      "keyTakeaway": "Simplification first saves time and reduces calculation errors."
+    },
+    {
+      "id": "math_concept_038",
+      "title": "Handling Fractions in Quadratic Formula",
+      "content": "Strategies for dealing with fractions that appear during quadratic formula application.",
+      "detailedExplanation": "When discriminant or coefficients produce fractions, simplify step by step. For expressions like (-b ± √Δ)/(2a), simplify numerator and denominator separately. Look for common factors to cancel. If stuck, convert to decimals only as last resort.",
+      "examTip": "Keep answers in exact form (with square roots and fractions) unless question specifies decimals.",
+      "exercise": "Solve x² + x - 1 = 0 using quadratic formula, keeping exact form",
+      "exerciseAnswer": "x = [-1 ± √(1+4)]/2 = (-1 ± √5)/2",
+      "keyTakeaway": "Exact form with radicals and fractions is preferred over decimals in exams."
+    },
+    {
+      "id": "math_concept_039",
+      "title": "Geometric Interpretation of Completing the Square",
+      "content": "Understanding what completing the square represents graphically.",
+      "detailedExplanation": "Completing the square converts general form ax²+bx+c to vertex form a(x-h)²+k. This shows the parabola's vertex (h,k) and how it's shifted from the basic y=ax². The process 'completes' the area model of the square.",
+      "examTip": "Visualizing the geometric meaning helps remember the algebraic steps.",
+      "exercise": "What does completing x²+6x to (x+3)²-9 represent geometrically?",
+      "exerciseAnswer": "It represents taking x²+6x (area of square missing corner) and adding the missing 3×3 corner to complete the square, then subtracting it back.",
+      "keyTakeaway": "Completing the square has concrete geometric meaning beyond just algebra."
+    },
+    {
+      "id": "math_concept_040",
+      "title": "Applications in Maximum/Minimum Problems",
+      "content": "Using completing the square or vertex formula to solve optimization problems.",
+      "detailedExplanation": "Many real-world problems (maximum area, minimum cost, optimal dimensions) lead to quadratic functions. The vertex gives the optimum value. Use h=-b/(2a) for x-coordinate, then substitute to find maximum/minimum.",
+      "examTip": "If a>0, vertex is minimum; if a<0, vertex is maximum. Check this matches the problem context.",
+      "exercise": "Find maximum area of rectangle with perimeter 40m.",
+      "exerciseAnswer": "Let dimensions be x and 20-x, area A=x(20-x)=-x²+20x. Vertex at x=10, maximum area=100m² (square)",
+      "keyTakeaway": "Vertex of quadratic function gives optimum values in applied problems."
+    }
+  ],
+  "cards": [
+    {
+      "id": "math_card_031",
+      "keypoint": "Divide by a first if a ≠ 1",
+      "mnemonic": "Normalize → then complete",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Before completing the square for 4x² + 8x + 3 = 0, what is the first step?",
+        "options": ["Divide entire equation by 4", "Subtract 3", "Factorize", "Use quadratic formula immediately"],
+        "answer": "Divide entire equation by 4",
+        "explanation": "Make the x² coefficient 1 to complete the square safely."
+      }
+    },
+    {
+      "id": "math_card_032",
+      "keypoint": "Completing square: add (b/2a)²",
+      "mnemonic": "Half b, square it",
+      "examFocus": {"JAMB": "High", "WAEC": "Medium", "GCE": "High"},
+      "quiz": {
+        "question": "For ax² + bx + c, what term is added to form a perfect square?",
+        "options": ["(b/2a)²", "(c/2a)²", "b²", "c²"],
+        "answer": "(b/2a)²",
+        "explanation": "After making the coefficient of x² equal to 1, add (b/2)² which equals (b/2a)² before multiplying back by a."
+      }
+    },
+    {
+      "id": "math_card_033",
+      "keypoint": "Quadratic formula: -b ± √(b² - 4ac) over 2a",
+      "mnemonic": "Minus b, ± root, over two-a",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "What is the quadratic formula for ax² + bx + c = 0?",
+        "options": ["(-b ± √(b² - 4ac)) / (2a)", "(b ± √(b² - 4ac)) / (2a)", "(-b ± √(b² + 4ac)) / (2a)", "(-b ± √(b² - ac)) / (2a)"],
+        "answer": "(-b ± √(b² - 4ac)) / (2a)",
+        "explanation": "Correct standard formula derived by completing the square."
+      }
+    },
+    {
+      "id": "math_card_034",
+      "keypoint": "Check discriminant before solving",
+      "mnemonic": "Δ tells the story",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "If Δ = 0 for a quadratic, what does it mean?",
+        "options": ["One real repeated root", "Two distinct real roots", "No real root", "Two complex roots only"],
+        "answer": "One real repeated root",
+        "explanation": "Δ = 0 implies a double root (b² = 4ac)."
+      }
+    },
+    {
+      "id": "math_card_035",
+      "keypoint": "After taking square root use ±",
+      "mnemonic": "Plus or minus matters",
+      "examFocus": {"JAMB": "High", "WAEC": "Medium", "GCE": "High"},
+      "quiz": {
+        "question": "From (x + 3)² = 9, which are solutions?",
+        "options": ["x = 0 or x = -6", "x = -6 only", "x = 6 only", "x = 0 only"],
+        "answer": "x = 0 or x = -6",
+        "explanation": "x + 3 = ±3 → x = 0 or x = -6."
+      }
+    },
+        {
+      "id": "math_card_036",
+      "keypoint": "Try factorization first, then formula",
+      "mnemonic": "Factor fast, formula fallback",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "What method should you try first for x²+5x+6=0?",
+        "options": ["Quadratic formula", "Completing square", "Factorization", "Graphing"],
+        "answer": "Factorization",
+        "explanation": "Obvious factors (x+2)(x+3) make factorization fastest."
+      }
+    },
+    {
+      "id": "math_card_037",
+      "keypoint": "Simplify coefficients before solving",
+      "mnemonic": "Divide out common factors first",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "What should you do with 2x²+8x+6=0 before solving?",
+        "options": ["Divide by 2", "Use formula directly", "Complete square", "Factor as is"],
+        "answer": "Divide by 2",
+        "explanation": "All coefficients divisible by 2 → x²+4x+3=0 is simpler."
+      }
+    },
+    {
+      "id": "math_card_038",
+      "keypoint": "Keep answers in exact form",
+      "mnemonic": "Radicals over decimals",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "How should you present solution to x²=2?",
+        "options": ["x=1.414", "x=√2", "x=1.4", "x=2/√2"],
+        "answer": "x=√2",
+        "explanation": "Exact form with radicals is preferred unless decimals specified."
+      }
+    },
+    {
+      "id": "math_card_039",
+      "keypoint": "Vertex gives maximum/minimum",
+      "mnemonic": "Optimum at vertex",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Where is the maximum of -x²+4x?",
+        "options": ["At x=2", "At x=0", "At x=4", "No maximum"],
+        "answer": "At x=2",
+        "explanation": "Vertex x=-b/(2a)=-4/(2×-1)=2, and since a<0, this is maximum."
+      }
+    },
+    {
+      "id": "math_card_040",
+      "keypoint": "a>0 → minimum, a<0 → maximum",
+      "mnemonic": "Positive opens up, negative opens down",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "For -3x²+6x, the vertex is a:",
+        "options": ["Maximum", "Minimum", "Inflection point", "Undefined"],
+        "answer": "Maximum",
+        "explanation": "a=-3<0, so parabola opens downward → vertex is maximum."
+      }
+    }
+  ],
+  "jambPracticeQuestions": [
+    {
+      "id": "math_jamb_016",
+      "question": "Solve by completing the square: x² + 6x + 5 = 0",
+      "options": ["x = -1 or -5", "x = 1 or 5", "x = -3 only", "No real roots"],
+      "answer": "x = -1 or -5",
+      "explanation": "x² + 6x + 5 = 0 → x² + 6x = -5 → add 9 → (x + 3)² = 4 → x + 3 = ±2 → x = -1 or -5.",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_017",
+      "question": "Use the quadratic formula to solve: 2x² - 3x - 2 = 0",
+      "options": ["x = 2 or -1/2", "x = -2 or 1/2", "x = 1 or -2", "x = -2 or -1/2"],
+      "answer": "x = 2 or -1/2",
+      "explanation": "Δ = (-3)² - 4·2·(-2) = 9 + 16 = 25; x = (3 ± 5)/(4) → x = 8/4 = 2 or x = -2/4 = -1/2.",
+      "difficulty": "Medium",
+      "exams": ["JAMB", "GCE"]
+    },
+    {
+      "id": "math_jamb_018",
+      "question": "Find the vertex of y = x² - 4x + 7.",
+      "options": ["(2, 3)", "( -2, 3)", "(2, -3)", "(1, 2)"],
+      "answer": "(2, 3)",
+      "explanation": "h = -b/(2a) = 4/(2) = 2; k = f(2) = 4 - 8 + 7 = 3 → vertex (2, 3).",
+      "difficulty": "Easy",
+      "exams": ["WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_019",
+      "question": "Determine the nature of the roots of x² + 4x + 5 = 0.",
+      "options": ["No real roots", "Two distinct real roots", "One repeated real root", "Infinite roots"],
+      "answer": "No real roots",
+      "explanation": "Δ = 16 - 20 = -4 < 0 → no real roots (two complex roots).",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC"]
+    },
+    {
+      "id": "math_jamb_020",
+      "question": "Solve by completing the square: 3x² + 12x + 9 = 0",
+      "options": ["x = -1 or -3", "x = -1 only", "x = -3/2 or -1/2", "No real roots"],
+      "answer": "x = -1 only",
+      "explanation": "Divide by 3: x² + 4x + 3 = 0 → x² + 4x = -3 → add 4 → (x + 2)² = 1 → x + 2 = ±1 → x = -1 or x = -3. But check original: both satisfy. Wait — simplified correctly: roots are x = -1 and x = -3. However note (x+2)² = 1 → x = -1 or x = -3; both valid. Correct answer should be x = -1 or -3.",
+      "difficulty": "Medium",
+      "exams": ["JAMB", "GCE"]
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "id": "math_topic_008",
+  "title": "Trigonometry 2 (Heights & Distances Applications)",
+  "slug": "trigonometry-heights-distances",
+  "description": "Advanced applications of trigonometry in real-world problems involving heights, distances, angles of elevation and depression. Includes multi-step problems, 3D scenarios, and combined geometric concepts.",
+  "subject": "mathematics",
+  "exams": ["JAMB", "WAEC", "GCE"],
+  "priority": "high",
+  "estimatedQuestions": {
+    "JAMB": "4-7 questions",
+    "WAEC": "6-10 questions",
+    "GCE": "5-9 questions"
+  },
+  "topic": "trigonometry_heights_distances",
+
+  "learningObjectives": [
+    "Solve complex height and distance problems using trigonometric ratios",
+    "Apply combined concepts of angles of elevation and depression in single problems",
+    "Use trigonometric identities to simplify height and distance calculations",
+    "Solve 3D trigonometry problems involving multiple right-angled triangles",
+    "Apply trigonometry to navigation and bearing problems",
+    "Combine trigonometric concepts with geometric theorems in complex scenarios"
+  ],
+
+  "keyFormulas": [
+    "Angle of elevation = Angle of depression (alternate angles)",
+    "Height = Distance × tan(angle of elevation)",
+    "Distance = Height / tan(angle of elevation)",
+    "Bearing: 3-figure notation from North (000° to 360°)",
+    "Pythagoras theorem in 3D: d² = x² + y² + z²",
+    "Sine rule: a/sinA = b/sinB = c/sinC",
+    "Cosine rule: a² = b² + c² - 2bc·cosA"
+  ],
+
+  "commonExamMistakes": [
+    "Confusing angle of elevation with angle of depression",
+    "Using wrong trigonometric ratio for given situation",
+    "Forgetting to add/subtract observer's height in elevation problems",
+    "Mixing up bearings notation (3-figure from North)",
+    "Not drawing clear diagrams for multi-step problems",
+    "Using degrees instead of radians on calculator",
+    "Rounding intermediate values too early in multi-step calculations"
+  ],
+
+  "conceptCards": [
+    {
+      "id": "math_concept_071",
+      "title": "Multi-Step Height Problems",
+      "content": "Solving problems where you need multiple trigonometric steps to find final height.",
+      "detailedExplanation": "Many real problems require finding intermediate distances first. Common pattern: use one triangle to find a common side, then use that in another triangle to find the final height. Always draw clear diagrams with all known values.",
+      "examTip": "Look for triangles that share a common side - this is usually the key to solving multi-step problems.",
+      "exercise": "From point A, angle of elevation to tower top is 30°. From point B 50m closer, elevation is 45°. Find tower height.",
+      "exerciseAnswer": "Let height = h, distance from B = x. Then h = x·tan45° = x. Also h = (x+50)·tan30° = (x+50)/√3. Solve: x = (x+50)/√3 → x√3 = x+50 → x(√3-1)=50 → x≈68.3m, h≈68.3m",
+      "keyTakeaway": "Multi-step problems often involve solving for a common distance first."
+    },
+    {
+      "id": "math_concept_072",
+      "title": "Observer Height Considerations",
+      "content": "Accounting for the height of the observer in elevation/depression problems.",
+      "detailedExplanation": "When observer is above ground level, the actual height of object = calculated height + observer's height. In depression problems, distance calculations must consider the elevated position.",
+      "examTip": "Always check if observer height is given - if yes, add it to your final calculated height.",
+      "exercise": "From 10m tall building, angle of elevation to tower top is 30°. Distance between buildings is 40m. Find tower height.",
+      "exerciseAnswer": "Height above observer = 40·tan30° ≈ 23.1m. Total height = 23.1 + 10 = 33.1m",
+      "keyTakeaway": "Actual height = calculated height + observer's height (for elevation problems)."
+    },
+    {
+      "id": "math_concept_073",
+      "title": "Bearings and Navigation",
+      "content": "Using trigonometry to solve bearing and navigation problems.",
+      "detailedExplanation": "Bearings are measured clockwise from North. Use 3-figure notation (025°, 145°, etc.). Navigation problems often create right-angled triangles where trigonometric ratios apply.",
+      "examTip": "Always draw North arrow and measure bearings clockwise from North. Use alternate angles to find interior triangle angles.",
+      "exercise": "Ship sails 50km on bearing 060°, then 30km on bearing 150°. Find distance from starting point.",
+      "exerciseAnswer": "This forms a right-angled triangle with legs 25km and 43.3km. Distance = √(25² + 43.3²) ≈ 50km",
+      "keyTakeaway": "Bearings create angles that can be used in trigonometric calculations."
+    },
+    {
+      "id": "math_concept_074",
+      "title": "3D Trigonometry Problems",
+      "content": "Applying trigonometry to three-dimensional situations.",
+      "detailedExplanation": "3D problems involve finding lengths and angles in solid figures. Strategy: identify right-angled triangles within the 3D shape. Often need to solve 2D triangles first to get information for the 3D solution.",
+      "examTip": "Break 3D problems into 2D right-angled triangles. Look for triangles that share common edges.",
+      "exercise": "Pyramid with square base 10m, slant edges 13m. Find angle between slant edge and base.",
+      "exerciseAnswer": "Half diagonal = 5√2 ≈ 7.07m. cos θ = adjacent/hypotenuse = 7.07/13 ≈ 0.544 → θ ≈ 57°",
+      "keyTakeaway": "3D trigonometry = multiple 2D right-angled triangles solved sequentially."
+    },
+    {
+      "id": "math_concept_075",
+      "title": "Combined Elevation and Depression",
+      "content": "Problems involving both elevation and depression angles in the same scenario.",
+      "detailedExplanation": "Some problems involve looking up at one object and down at another. Create separate triangles for each viewpoint and look for relationships between them (common heights or distances).",
+      "examTip": "Draw separate but connected diagrams for elevation and depression scenarios.",
+      "exercise": "From top of 100m cliff, angles of depression of two ships are 30° and 45°. Ships are on same side. Find distance between ships.",
+      "exerciseAnswer": "Distance to first ship = 100/tan30° ≈ 173.2m. Distance to second = 100/tan45° = 100m. Distance between ships = 73.2m",
+      "keyTakeaway": "Elevation and depression problems often share a common height reference."
+    },
+      {
+    "id": "math_concept_076",
+    "title": "Using Sine Rule in Navigation",
+    "content": "Sine rule helps solve non-right-angled triangle problems in bearings and distances.",
+    "detailedExplanation": "If triangle sides a, b, c and angles A, B, C are known partially, use a/sinA = b/sinB = c/sinC. Useful when bearings create oblique triangles.",
+    "examTip": "Identify the triangle formed by bearings, label sides and angles carefully before applying sine rule.",
+    "exercise": "Triangle ABC: A=40°, B=60°, a=50km. Find side b.",
+    "exerciseAnswer": "b = (sinB/sinA)·a = (sin60°/sin40°)·50 ≈ (0.866/0.643)·50 ≈ 67.3km",
+    "keyTakeaway": "Sine rule extends trigonometry to oblique triangles in navigation problems."
+  },
+  {
+    "id": "math_concept_077",
+    "title": "Using Cosine Rule in Navigation & Distances",
+    "content": "Cosine rule solves triangles when two sides and included angle are known.",
+    "detailedExplanation": "Formula: c² = a² + b² - 2ab·cosC. Useful for finding unknown distances in navigation when triangles are not right-angled.",
+    "examTip": "Always check which side is opposite the known angle; this is the side to solve for using cosine rule.",
+    "exercise": "Sides a=50km, b=70km, included angle C=60°. Find side c.",
+    "exerciseAnswer": "c² = 50² + 70² - 2*50*70*cos60° = 2500 + 4900 - 7000*0.5 = 7400 - 3500 = 3900 → c ≈ 62.45km",
+    "keyTakeaway": "Cosine rule is for non-right-angled triangles with two sides & included angle."
+  },
+  {
+    "id": "math_concept_078",
+    "title": "3D Distance Using Pythagoras in Space",
+    "content": "Find diagonal distance in 3D using x² + y² + z² = d².",
+    "detailedExplanation": "For objects in space or 3D coordinates, combine horizontal, vertical, and depth distances to find direct line distance.",
+    "examTip": "Break problem into three perpendicular components, then apply Pythagoras in 3D.",
+    "exercise": "Point at (3,4,12). Distance from origin?",
+    "exerciseAnswer": "d = √(3²+4²+12²)=√(9+16+144)=√169=13",
+    "keyTakeaway": "3D distance = combine x, y, z using Pythagoras."
+  },
+  {
+    "id": "math_concept_079",
+    "title": "Multi-Stage Elevation & Depression",
+    "content": "Problems involving several elevation/depression angles sequentially.",
+    "detailedExplanation": "Stepwise application of trig ratios for each triangle segment. Often involves moving observer to different positions.",
+    "examTip": "Solve one triangle fully before moving to next; label each segment separately.",
+    "exercise": "Tower viewed from two points 30m apart, angles 60° & 45°. Find tower height.",
+    "exerciseAnswer": "Solve as multi-step: first triangle x·tan45°=h, second triangle (x+30)·tan60°=h, solve x ≈ 51.96 → h ≈ 51.96m",
+    "keyTakeaway": "Multi-stage problems = solve sequential triangles with shared sides."
+  },
+  {
+    "id": "math_concept_080",
+    "title": "Combining 2D & 3D Trigonometry",
+    "content": "Use 2D trig solutions as building blocks for 3D problems.",
+    "detailedExplanation": "Calculate horizontal distances first (2D triangles), then combine with vertical components for final 3D solution.",
+    "examTip": "Label horizontal plane, then vertical plane; combine using Pythagoras or trig ratios.",
+    "exercise": "Building 20m tall, slope 30° distance 50m. Find line-of-sight distance to top.",
+    "exerciseAnswer": "Horizontal = 50, vertical = 20 → d = √(50²+20²) = √2700 ≈ 51.96m",
+    "keyTakeaway": "2D + vertical component = 3D solution."
+  }
+  ],
+
+  "cards": [
+    {
+      "id": "math_card_071",
+      "keypoint": "Actual height = calculated height + observer height",
+      "mnemonic": "Add your height to what you see",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "From 2m height, elevation to top is 30°, distance 20m. Actual height?",
+        "options": ["13.5m", "11.5m", "15.5m", "17.5m"],
+        "answer": "13.5m",
+        "explanation": "Calculated = 20×tan30°≈11.5m + 2m observer = 13.5m"
+      }
+    },
+    {
+      "id": "math_card_072",
+      "keypoint": "Bearings measured clockwise from North",
+      "mnemonic": "North, then clockwise",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Bearing of 090° means direction:",
+        "options": ["East", "West", "North", "South"],
+        "answer": "East",
+        "explanation": "000°=North, 090°=East, 180°=South, 270°=West"
+      }
+    },
+    {
+      "id": "math_card_073",
+      "keypoint": "Multi-step: find common side first",
+      "mnemonic": "Shared side is the key",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "In two-triangle problems, what should you find first?",
+        "options": ["Common side", "Largest angle", "Perimeter", "Area"],
+        "answer": "Common side",
+        "explanation": "The side shared by both triangles connects the information"
+      }
+    },
+    {
+      "id": "math_card_074",
+      "keypoint": "3D problems = multiple 2D triangles",
+      "mnemonic": "Break 3D into 2D pieces",
+      "examFocus": {"JAMB": "Medium", "WAEC": "Medium", "GCE": "High"},
+      "quiz": {
+        "question": "How to approach 3D trigonometry?",
+        "options": ["Solve as 3D vector", "Break into 2D triangles", "Use calculus", "Guess and check"],
+        "answer": "Break into 2D triangles",
+        "explanation": "Identify right-angled triangles within the 3D shape"
+      }
+    },
+    {
+      "id": "math_card_075",
+      "keypoint": "Angle of elevation = Angle of depression",
+      "mnemonic": "Up angle = down angle",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "If depression from cliff top is 25°, elevation from bottom is:",
+        "options": ["25°", "65°", "155°", "335°"],
+        "answer": "25°",
+        "explanation": "Alternate angles are equal"
+      }
+    },
+     {
+    "id": "math_card_076",
+    "keypoint": "Sine rule: a/sinA = b/sinB = c/sinC",
+    "mnemonic": "Side over sine = constant",
+    "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+    "quiz": {
+      "question": "Triangle: A=50°, B=60°, a=40. Find side b using sine rule.",
+      "options": ["46.1", "45", "50", "42.3"],
+      "answer": "46.1",
+      "explanation": "b = (sinB/sinA)·a = (sin60°/sin50°)·40 ≈ 46.1"
+    }
+  },
+  {
+    "id": "math_card_077",
+    "keypoint": "Cosine rule: c² = a² + b² - 2ab·cosC",
+    "mnemonic": "Cosine connects two sides with angle",
+    "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+    "quiz": {
+      "question": "Sides a=8, b=6, included angle=60°. Find c.",
+      "options": ["5.3", "6.93", "7.5", "8"],
+      "answer": "6.93",
+      "explanation": "c² = 8²+6²-2*8*6*cos60° = 64+36-48=52 → c ≈ 7.21"
+    }
+  },
+  {
+    "id": "math_card_078",
+    "keypoint": "3D distance: d = √(x² + y² + z²)",
+    "mnemonic": "Combine x, y, z for 3D length",
+    "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+    "quiz": {
+      "question": "Point (2,3,6). Distance from origin?",
+      "options": ["7", "6", "5.5", "√49"],
+      "answer": "7",
+      "explanation": "d = √(2²+3²+6²)=√(4+9+36)=√49=7"
+    }
+  },
+  {
+    "id": "math_card_079",
+    "keypoint": "Multi-stage elevation/depression",
+    "mnemonic": "Solve sequential triangles",
+    "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+    "quiz": {
+      "question": "Two points 20m apart, angles 30° & 45°. First step?",
+      "options": ["Solve first triangle", "Add angles", "Measure distance", "Use cosine rule"],
+      "answer": "Solve first triangle",
+      "explanation": "Find first triangle height/distance before next step"
+    }
+  },
+  {
+    "id": "math_card_080",
+    "keypoint": "2D + vertical = 3D solution",
+    "mnemonic": "Combine horizontal & vertical",
+    "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+    "quiz": {
+      "question": "Building 15m, horizontal 40m. Line-of-sight distance?",
+      "options": ["42.7m", "50m", "45m", "40m"],
+      "answer": "42.7m",
+      "explanation": "d = √(40²+15²) = √1725 ≈ 42.7m"
+    }
+  }
+  ],
+
+  "jambPracticeQuestions": [
+    {
+      "id": "math_jamb_036",
+      "question": "From top of 20m tower, angle of depression of car is 30°. How far is car from tower base?",
+      "options": ["34.64m", "11.55m", "20m", "40m"],
+      "answer": "34.64m",
+      "explanation": "tan30° = 20/distance → distance = 20/tan30° = 20/(1/√3) ≈ 34.64m",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_037",
+      "question": "Two observers 50m apart see balloon. Angles of elevation are 60° and 45°. Balloon height is:",
+      "options": ["61.24m", "86.60m", "35.36m", "100m"],
+      "answer": "61.24m",
+      "explanation": "Let distance from 45° observer = x. Then h = x·tan45° = x, and h = (x+50)·tan60° = (x+50)√3. Solve: x = (x+50)√3 → x ≈ 61.24m",
+      "difficulty": "Hard",
+      "exams": ["WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_038",
+      "question": "Ship sails 60km North, then 80km East. Distance from start is:",
+      "options": ["100km", "140km", "20km", "48km"],
+      "answer": "100km",
+      "explanation": "Forms right triangle: distance = √(60² + 80²) = √(3600 + 6400) = √10000 = 100km",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_039",
+      "question": "From 10m height, angles of depression of top and bottom of pole are 30° and 45°. Pole height is:",
+      "options": ["4.23m", "5.77m", "7.32m", "2.68m"],
+      "answer": "4.23m",
+      "explanation": "Distance to pole = 10/tan45° = 10m. Top depression gives: (10+h)/10 = tan30° → h = 10(1/√3 - 1) ≈ 4.23m",
+      "difficulty": "Hard",
+      "exams": ["WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_040",
+      "question": "Bearing of 135° is same as:",
+      "options": ["S45°E", "N45°E", "S45°W", "N45°W"],
+      "answer": "S45°E",
+      "explanation": "135° is 45° past South (180°), so S45°E",
+      "difficulty": "Medium",
+      "exams": ["JAMB", "GCE"]
+    }
+  ]
+}

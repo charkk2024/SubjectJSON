@@ -1,0 +1,318 @@
+{
+  "id": "math_topic_010",
+  "title": "Number Bases & Modular Arithmetic",
+  "slug": "number-bases-modular-arithmetic",
+  "description": "Understanding and converting between different number bases (binary, decimal, octal, hexadecimal) and basic modular arithmetic concepts including congruence and clock arithmetic.",
+  "subject": "mathematics",
+  "exams": ["JAMB", "WAEC", "GCE"],
+  "priority": "medium",
+  "estimatedQuestions": {
+    "JAMB": "3-5 questions",
+    "WAEC": "4-7 questions",
+    "GCE": "3-6 questions"
+  },
+  "topic": "number_bases_modular",
+
+  "learningObjectives": [
+    "Convert numbers between binary, decimal, octal and hexadecimal bases",
+    "Perform arithmetic operations in different number bases",
+    "Understand place value in non-decimal number systems",
+    "Apply modular arithmetic concepts and notation",
+    "Solve problems involving congruence modulo n",
+    "Use clock arithmetic and cyclic patterns",
+    "Apply number base concepts to computer science contexts"
+  ],
+
+  "keyFormulas": [
+    "Base conversion: Multiply digits by base^position",
+    "Binary: base 2, digits 0-1",
+    "Octal: base 8, digits 0-7",
+    "Decimal: base 10, digits 0-9",
+    "Hexadecimal: base 16, digits 0-9, A-F",
+    "Modular congruence: a ≡ b (mod n) means n divides (a - b)",
+    "Modular arithmetic: (a + b) mod n, (a × b) mod n"
+  ],
+
+  "commonExamMistakes": [
+    "Forgetting that digits in base n range from 0 to n-1",
+    "Mixing up place values when converting between bases",
+    "Confusing hexadecimal digits A-F with decimal values",
+    "Misunderstanding modular congruence notation",
+    "Applying decimal arithmetic rules to other bases incorrectly",
+    "Forgetting to convert back to required base after operations",
+    "Miscalculating remainders in modular arithmetic"
+  ],
+
+  "conceptCards": [
+    {
+      "id": "math_concept_091",
+      "title": "Understanding Number Bases",
+      "content": "Different number systems use different bases and digit sets",
+      "detailedExplanation": "A number base tells us how many digits are available. Decimal (base 10): digits 0-9. Binary (base 2): digits 0-1. Octal (base 8): digits 0-7. Hexadecimal (base 16): digits 0-9, A-F where A=10, B=11, C=12, D=13, E=14, F=15. Each position represents a power of the base.",
+      "examTip": "Remember: Maximum digit in base n is n-1. No digit can equal or exceed the base.",
+      "exercise": "What are the valid digits in base 5?",
+      "exerciseAnswer": "0, 1, 2, 3, 4 (digits 0 to 5-1)",
+      "keyTakeaway": "Base n uses digits 0 through n-1"
+    },
+    {
+      "id": "math_concept_092",
+      "title": "Converting Between Bases",
+      "content": "Methods for converting numbers between different bases",
+      "detailedExplanation": "To convert from base n to decimal: multiply each digit by n^position and sum. To convert from decimal to base n: repeatedly divide by n and read remainders in reverse order. Position values: rightmost digit = n^0, next = n^1, etc.",
+      "examTip": "When converting decimal to another base, read remainders from bottom to top.",
+      "exercise": "Convert 1011₂ (binary) to decimal",
+      "exerciseAnswer": "1×2³ + 0×2² + 1×2¹ + 1×2⁰ = 8 + 0 + 2 + 1 = 11₁₀",
+      "keyTakeaway": "Conversion uses place values: digit × base^position"
+    },
+    {
+      "id": "math_concept_093",
+      "title": "Arithmetic in Different Bases",
+      "content": "Performing addition, subtraction, multiplication in non-decimal bases",
+      "detailedExplanation": "Use the same algorithms as decimal arithmetic, but remember the base. When sum of digits equals or exceeds the base, carry over to next column. In subtraction, borrow using the base value.",
+      "examTip": "Practice base arithmetic by thinking of it as 'clock arithmetic' - when you reach the base, reset and carry.",
+      "exercise": "Add 101₁₂ + 111₂ in binary",
+      "exerciseAnswer": "101 + 111 = 1100₂ (5 + 7 = 12 in decimal)",
+      "keyTakeaway": "Carry when digit sum equals or exceeds the base"
+    },
+    {
+      "id": "math_concept_094",
+      "title": "Modular Arithmetic Basics",
+      "content": "Understanding congruence modulo n and clock arithmetic",
+      "detailedExplanation": "a ≡ b (mod n) means a and b have the same remainder when divided by n. Equivalently, n divides (a - b). Modular arithmetic is like clock arithmetic: 15 ≡ 3 (mod 12) because both give remainder 3 when divided by 12.",
+      "examTip": "Think of modular arithmetic as 'remainder arithmetic' - it's about what's left over after division.",
+      "exercise": "Simplify 27 mod 5",
+      "exerciseAnswer": "27 ÷ 5 = 5 remainder 2, so 27 ≡ 2 (mod 5)",
+      "keyTakeaway": "a mod n = remainder when a is divided by n"
+    },
+    {
+      "id": "math_concept_095",
+      "title": "Operations in Modular Arithmetic",
+      "content": "Addition, subtraction, multiplication modulo n",
+      "detailedExplanation": "In modular arithmetic: (a + b) mod n = [(a mod n) + (b mod n)] mod n. Same for subtraction and multiplication. Division is more complex and requires modular inverses.",
+      "examTip": "You can reduce numbers modulo n before operating to simplify calculations.",
+      "exercise": "Calculate (17 + 23) mod 7",
+      "exerciseAnswer": "17 mod 7 = 3, 23 mod 7 = 2, so (3 + 2) mod 7 = 5 mod 7 = 5",
+      "keyTakeaway": "Operate on remainders, then take final remainder"
+    },
+    {    "id": "math_concept_096",
+    "title": "Binary to Hexadecimal Conversion",
+    "content": "Convert binary numbers directly to hexadecimal",
+    "detailedExplanation": "Group binary digits in sets of 4 from right to left. Each group corresponds to a single hex digit. Example: 11011110₂ → 1101 1110 → D E₁₆.",
+    "examTip": "Pad with zeros on the left if necessary to make groups of 4.",
+    "exercise": "Convert 10101110₂ to hexadecimal",
+    "exerciseAnswer": "1010 1110 → A E₁₆",
+    "keyTakeaway": "Binary to hex: group 4 bits per hex digit"
+  },
+  {
+    "id": "math_concept_097",
+    "title": "Hexadecimal to Binary Conversion",
+    "content": "Convert hexadecimal numbers directly to binary",
+    "detailedExplanation": "Convert each hex digit to 4-bit binary equivalent. Example: 3F₁₆ → 0011 1111₂.",
+    "examTip": "Always use 4 bits per hex digit for accuracy.",
+    "exercise": "Convert B4₁₆ to binary",
+    "exerciseAnswer": "B=1011, 4=0100 → 10110100₂",
+    "keyTakeaway": "Hex to binary: 1 hex digit = 4 binary bits"
+  },
+  {
+    "id": "math_concept_098",
+    "title": "Octal to Binary Conversion",
+    "content": "Convert octal numbers directly to binary",
+    "detailedExplanation": "Each octal digit converts to 3-bit binary. Example: 57₈ → 101 111₂ → 101111₂.",
+    "examTip": "Group binary digits in sets of 3 per octal digit.",
+    "exercise": "Convert 63₈ to binary",
+    "exerciseAnswer": "6=110, 3=011 → 110011₂",
+    "keyTakeaway": "Octal to binary: 1 octal digit = 3 binary bits"
+  },
+  {
+    "id": "math_concept_099",
+    "title": "Binary Addition with Carry",
+    "content": "Adding binary numbers with carrying over",
+    "detailedExplanation": "Use column addition like decimal, but carry occurs when sum ≥ 2. Example: 1011 + 1101 → 11000₂.",
+    "examTip": "Double-check each column sum and carry to avoid mistakes.",
+    "exercise": "Add 1110₂ + 1011₂",
+    "exerciseAnswer": "1110 + 1011 = 11001₂",
+    "keyTakeaway": "Binary addition: carry when sum ≥ 2"
+  },
+  {
+    "id": "math_concept_100",
+    "title": "Modular Multiplication",
+    "content": "(a × b) mod n = [(a mod n) × (b mod n)] mod n",
+    "detailedExplanation": "Break large numbers into remainders modulo n first, then multiply to simplify. Example: (14 × 9) mod 5 = (14 mod 5 × 9 mod 5) mod 5 = (4×4) mod 5 = 16 mod 5 = 1.",
+    "examTip": "Always reduce numbers modulo n before multiplying to save time.",
+    "exercise": "Compute (12 × 15) mod 7",
+    "exerciseAnswer": "12 mod 7 = 5, 15 mod 7 = 1 → 5 × 1 mod 7 = 5",
+    "keyTakeaway": "Reduce before multiplying, then take mod n"
+  }
+  ],
+
+  "cards": [
+    {
+      "id": "math_card_091",
+      "keypoint": "Base n uses digits 0 to n-1",
+      "mnemonic": "Digits count from zero to base-minus-one",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Valid digits in base 4 are:",
+        "options": ["0,1,2,3", "1,2,3,4", "0,1,2", "0,1,2,3,4"],
+        "answer": "0,1,2,3",
+        "explanation": "Base 4 uses digits 0 through 3 (4-1)"
+      }
+    },
+    {
+      "id": "math_card_092",
+      "keypoint": "Binary = base 2, Hexadecimal = base 16",
+      "mnemonic": "Bi=2, Hex=6+10=16",
+      "examFocus": {"JAMB": "High", "WAEC": "Medium", "GCE": "High"},
+      "quiz": {
+        "question": "Which base uses digits 0-9 and A-F?",
+        "options": ["Binary", "Octal", "Decimal", "Hexadecimal"],
+        "answer": "Hexadecimal",
+        "explanation": "Hexadecimal is base 16: 0-9, A=10, B=11, C=12, D=13, E=14, F=15"
+      }
+    },
+    {
+      "id": "math_card_093",
+      "keypoint": "a ≡ b (mod n) means same remainder when ÷ n",
+      "mnemonic": "Congruent = same remainder",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "What does 14 ≡ 2 (mod 4) mean?",
+        "options": ["14 = 2×4", "14-2=12", "Both have remainder 2 when ÷4", "14+2=16"],
+        "answer": "Both have remainder 2 when ÷4",
+        "explanation": "14÷4=3 remainder 2, 2÷4=0 remainder 2"
+      }
+    },
+    {
+      "id": "math_card_094",
+      "keypoint": "Carry when digit sum ≥ base",
+      "mnemonic": "Sum meets base → carry over",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+      "quiz": {
+        "question": "In base 8, 7 + 1 equals:",
+        "options": ["8", "10₈", "9", "11₈"],
+        "answer": "10₈",
+        "explanation": "7+1=8, but 8 in base 8 is 10₈ (1 eight and 0 ones)"
+      }
+    },
+    {
+      "id": "math_card_095",
+      "keypoint": "Modular arithmetic = clock arithmetic",
+      "mnemonic": "Think clock faces",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "In mod 12, 15 o'clock is same as:",
+        "options": ["3 o'clock", "1 o'clock", "5 o'clock", "15 o'clock"],
+        "answer": "3 o'clock",
+        "explanation": "15 mod 12 = 3, like 3 hours past 12"
+      }
+    },
+     {
+    "id": "math_card_096",
+    "keypoint": "Binary ↔ Hexadecimal: 4 bits per hex digit",
+    "mnemonic": "Group 4 bits for hex",
+    "examFocus": {"JAMB": "High", "WAEC": "Medium", "GCE": "High"},
+    "quiz": {
+      "question": "Binary 11010111₂ in hexadecimal is:",
+      "options": ["D7", "B7", "C7", "A7"],
+      "answer": "D7",
+      "explanation": "1101 0111 → D7₁₆"
+    }
+  },
+  {
+    "id": "math_card_097",
+    "keypoint": "Hex ↔ Binary: 1 hex = 4 binary bits",
+    "mnemonic": "Each hex digit = 4 bits",
+    "examFocus": {"JAMB": "High", "WAEC": "Medium", "GCE": "High"},
+    "quiz": {
+      "question": "Convert 9C₁₆ to binary",
+      "options": ["10011100", "10111100", "10011010", "10011001"],
+      "answer": "10011100",
+      "explanation": "9=1001, C=1100 → 10011100₂"
+    }
+  },
+  {
+    "id": "math_card_098",
+    "keypoint": "Octal ↔ Binary: 1 octal = 3 binary bits",
+    "mnemonic": "Group 3 bits per octal",
+    "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+    "quiz": {
+      "question": "Convert 74₈ to binary",
+      "options": ["111100", "111010", "111101", "111001"],
+      "answer": "111100",
+      "explanation": "7=111, 4=100 → 111100₂"
+    }
+  },
+  {
+    "id": "math_card_099",
+    "keypoint": "Binary addition: carry when sum ≥ 2",
+    "mnemonic": "Sum meets 2 → carry over",
+    "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+    "quiz": {
+      "question": "Add 1011₂ + 1101₂",
+      "options": ["11000₂", "10110₂", "11100₂", "10011₂"],
+      "answer": "11000₂",
+      "explanation": "1011 + 1101 = 11000₂ (column-wise addition with carry)"
+    }
+  },
+  {
+    "id": "math_card_100",
+    "keypoint": "Modular multiplication: reduce first, then multiply",
+    "mnemonic": "Remainders before multiplying",
+    "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+    "quiz": {
+      "question": "Compute (8 × 13) mod 5",
+      "options": ["4", "3", "2", "1"],
+      "answer": "4",
+      "explanation": "8 mod 5 = 3, 13 mod 5 = 3 → 3×3=9 → 9 mod 5 = 4"
+    }
+  }
+  ],
+
+  "jambPracticeQuestions": [
+    {
+      "id": "math_jamb_046",
+      "question": "Convert 1011₂ (binary) to decimal",
+      "options": ["11", "13", "15", "17"],
+      "answer": "11",
+      "explanation": "1×8 + 0×4 + 1×2 + 1×1 = 8 + 0 + 2 + 1 = 11",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_047",
+      "question": "What is 27 mod 5?",
+      "options": ["2", "3", "4", "5"],
+      "answer": "2",
+      "explanation": "27 ÷ 5 = 5 remainder 2, so 27 mod 5 = 2",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_048",
+      "question": "Add 110₁₂ + 101₁₂ in binary",
+      "options": ["1011₂", "1001₂", "1111₂", "1101₂"],
+      "answer": "1011₂",
+      "explanation": "110₂ = 6, 101₂ = 5, sum = 11 = 1011₂",
+      "difficulty": "Medium",
+      "exams": ["WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_049",
+      "question": "Convert 25₁₀ to base 3",
+      "options": ["221₃", "211₃", "222₃", "201₃"],
+      "answer": "221₃",
+      "explanation": "25 ÷ 3 = 8 remainder 1, 8 ÷ 3 = 2 remainder 2, 2 ÷ 3 = 0 remainder 2 → 221₃",
+      "difficulty": "Medium",
+      "exams": ["JAMB", "GCE"]
+    },
+    {
+      "id": "math_jamb_050",
+      "question": "If a ≡ 3 (mod 7) and b ≡ 5 (mod 7), then (a + b) mod 7 = ?",
+      "options": ["1", "2", "3", "4"],
+      "answer": "1",
+      "explanation": "a + b ≡ 3 + 5 = 8 ≡ 1 (mod 7)",
+      "difficulty": "Medium",
+      "exams": ["WAEC", "GCE"]
+    }
+  ]
+}

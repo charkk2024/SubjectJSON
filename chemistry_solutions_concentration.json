@@ -1,0 +1,296 @@
+{
+  "id": "chem_topic_006",
+  "title": "Solutions and Concentration",
+  "slug": "solutions-concentration",
+  "description": "Study of solution types, concentration units, colligative properties, solubility, and solution behavior",
+  "subject": "chemistry",
+  "exams": ["JAMB", "WAEC", "GCE"],
+  "priority": "high",
+  "estimatedQuestions": {
+    "JAMB": "8-12 questions",
+    "WAEC": "10-14 questions",
+    "GCE": "9-13 questions"
+  },
+  "topic": "solutions_concentration",
+  "learningObjectives": [
+    "Define different types of solutions and their properties",
+    "Calculate various concentration units including molarity and molality",
+    "Understand colligative properties and their applications",
+    "Apply solubility rules and predict precipitation",
+    "Solve dilution and titration problems"
+  ],
+  "keyFormulas": [
+    "Molarity (M) = moles solute / liters solution",
+    "Molality (m) = moles solute / kg solvent",
+    "Mass % = (mass solute / mass solution) × 100%",
+    "M₁V₁ = M₂V₂ (dilution formula)",
+    "ΔT_b = K_b × m × i (boiling point elevation)"
+  ],
+  "commonExamMistakes": [
+    "Confusing molarity and molality",
+    "Not converting units properly in concentration calculations",
+    "Forgetting van't Hoff factor in colligative properties",
+    "Mixing up solute and solvent in percentage calculations",
+    "Not understanding the difference between solubility and concentration"
+  ],
+  "conceptCards": [
+    {
+      "id": "chem_concept_033",
+      "title": "Types of Solutions and Solubility",
+      "content": "A solution is a homogeneous mixture of two or more substances with uniform composition throughout.\n\n**Solution Components**:\n• Solute: Substance being dissolved (usually smaller amount)\n• Solvent: Substance doing the dissolving (usually larger amount)\n\n**Types of Solutions**:\n• Solid in liquid: Salt water\n• Liquid in liquid: Alcohol in water\n• Gas in liquid: Carbonated drinks\n• Solid in solid: Alloys (brass)\n• Gas in gas: Air\n\n**Solubility Factors**:\n• Temperature (usually increases solubility)\n• Pressure (affects gases only)\n• Nature of solute and solvent ('like dissolves like')",
+      "detailedExplanation": "Solutions can exist in any combination of states. 'Like dissolves like' means polar solvents dissolve polar solutes, non-polar dissolve non-polar. Temperature usually increases solid solubility but decreases gas solubility. Pressure significantly affects gas solubility (Henry's Law).",
+      "examTip": "JAMB frequently tests 'like dissolves like' - polar dissolves polar, non-polar dissolves non-polar!",
+      "exercise": "Will NaCl dissolve in water? Will oil dissolve in water? Why?",
+      "exerciseAnswer": "NaCl dissolves (polar-polar); Oil doesn't dissolve (non-polar in polar solvent)",
+      "keyTakeaway": "Solutions homogeneous; 'like dissolves like'; temperature/pressure affect solubility"
+    },
+    {
+      "id": "chem_concept_034",
+      "title": "Concentration Units - Molarity and Molality",
+      "content": "Concentration measures how much solute is dissolved in a given amount of solvent or solution.\n\n**Molarity (M)**:\n• Moles solute per liter of solution\n• M = moles solute / liters solution\n• Temperature dependent (volume changes)\n\n**Molality (m)**:\n• Moles solute per kilogram solvent\n• m = moles solute / kg solvent\n• Temperature independent (mass constant)\n\n**Other Units**:\n• Mass percentage: (mass solute/mass solution) × 100%\n• Parts per million (ppm): mg solute/kg solution\n• Mole fraction: moles component/total moles",
+      "detailedExplanation": "Molarity is most common in lab work. Molality is used in colligative property calculations. For dilute aqueous solutions, molarity ≈ molality. Mass percentage is common in commercial products.",
+      "examTip": "WAEC often tests the difference between molarity and molality - molarity uses solution volume, molality uses solvent mass!",
+      "exercise": "Calculate molarity and molality of 58.5g NaCl in 500g water (final volume 520mL).",
+      "exerciseAnswer": "Moles NaCl = 58.5/58.5 = 1 mole; M = 1/0.52 = 1.92 M; m = 1/0.5 = 2 m",
+      "keyTakeaway": "Molarity = moles/L solution; Molality = moles/kg solvent"
+    },
+    {
+      "id": "chem_concept_035",
+      "title": "Dilution Calculations and Standard Solutions",
+      "content": "Dilution reduces concentration by adding more solvent while keeping moles of solute constant.\n\n**Dilution Formula**: M₁V₁ = M₂V₂\n\n**Where**:\n• M₁ = Initial concentration\n• V₁ = Initial volume\n• M₂ = Final concentration\n• V₂ = Final volume\n\n**Standard Solutions**:\n• Solutions of accurately known concentration\n• Prepared using volumetric flasks\n• Used in titrations and quantitative analysis\n\n**Serial Dilution**:\n• Multiple successive dilutions\n• Used when large dilution factors needed",
+      "detailedExplanation": "The dilution formula works because moles before = moles after dilution. Always use consistent volume units. Standard solutions require precise preparation for accurate analytical work.",
+      "examTip": "All exams test dilution calculations - remember M₁V₁ = M₂V₂ and watch your units!",
+      "exercise": "What volume of 6M HCl needed to make 2L of 0.5M HCl?",
+      "exerciseAnswer": "M₁V₁ = M₂V₂ → 6 × V₁ = 0.5 × 2 → V₁ = 1/6 = 0.167 L = 167 mL",
+      "keyTakeaway": "Dilution: M₁V₁ = M₂V₂; moles solute constant"
+    },
+    {
+      "id": "chem_concept_036",
+      "title": "Colligative Properties - Definition and Types",
+      "content": "Colligative properties depend on the number of solute particles, not their identity.\n\n**Four Colligative Properties**:\n1. Vapor pressure lowering\n2. Boiling point elevation\n3. Freezing point depression\n4. Osmotic pressure\n\n**Key Relationships**:\n• ΔT_b = K_b × m × i (boiling point elevation)\n• ΔT_f = K_f × m × i (freezing point depression)\n• π = MRT × i (osmotic pressure)\n\n**Van't Hoff Factor (i)**:\n• Number of particles per formula unit\n• NaCl: i = 2 (Na⁺ + Cl⁻)\n• CaCl₂: i = 3 (Ca²⁺ + 2Cl⁻)",
+      "detailedExplanation": "Colligative properties are proportional to molality, not molarity. Electrolytes have larger effects due to dissociation. The constants K_b and K_f are solvent-specific (water: K_b=0.512, K_f=1.86).",
+      "examTip": "GCE frequently tests van't Hoff factor - remember electrolytes give larger colligative effects!",
+      "exercise": "Which has greater freezing point depression: 1m glucose or 1m NaCl?",
+      "exerciseAnswer": "1m NaCl (i=2) has greater depression than 1m glucose (i=1)",
+      "keyTakeaway": "Colligative properties depend on particle number; electrolytes have larger effects"
+    },
+    {
+      "id": "chem_concept_037",
+      "title": "Vapor Pressure Lowering and Raoult's Law",
+      "content": "Adding solute to solvent lowers the vapor pressure of the solution.\n\n**Raoult's Law**:\n• For ideal solutions: P_solution = X_solvent × P°_solvent\n• P_solution = vapor pressure of solution\n• X_solvent = mole fraction of solvent\n• P°_solvent = vapor pressure of pure solvent\n\n**Vapor Pressure Lowering**:\n• ΔP = X_solute × P°_solvent\n• Proportional to mole fraction of solute\n\n**Applications**:\n• Explains why salt solutions boil at higher temperatures\n• Used in humidity control\n• Important in distillation processes",
+      "detailedExplanation": "Non-volatile solutes lower vapor pressure because they occupy surface positions that solvent molecules would otherwise occupy. This reduction in vapor pressure leads to boiling point elevation.",
+      "examTip": "JAMB often tests that non-volatile solutes lower vapor pressure and raise boiling point!",
+      "exercise": "If pure water has vapor pressure 23.8 mmHg at 25°C, what is vapor pressure of solution with X_water=0.9?",
+      "exerciseAnswer": "P_solution = 0.9 × 23.8 = 21.42 mmHg",
+      "keyTakeaway": "Raoult's Law: P_solution = X_solvent × P°_solvent; solutes lower vapor pressure"
+    },
+    {
+      "id": "chem_concept_038",
+      "title": "Boiling Point Elevation and Freezing Point Depression",
+      "content": "Solutions have higher boiling points and lower freezing points than pure solvents.\n\n**Boiling Point Elevation**:\n• ΔT_b = K_b × m × i\n• K_b = ebullioscopic constant\n• Solutions boil at higher temperatures\n\n**Freezing Point Depression**:\n• ΔT_f = K_f × m × i\n• K_f = cryoscopic constant\n• Solutions freeze at lower temperatures\n\n**Constants for Water**:\n• K_b = 0.512 °C/m\n• K_f = 1.86 °C/m\n\n**Practical Applications**:\n• Antifreeze in car radiators\n• Salt on icy roads\n• Cooking temperature adjustments",
+      "detailedExplanation": "Vapor pressure lowering requires higher temperature to reach atmospheric pressure (boiling). Freezing point depression occurs because solute particles disrupt crystal formation. These effects are used in many practical applications.",
+      "examTip": "WAEC frequently tests practical applications - salt on roads lowers freezing point!",
+      "exercise": "Calculate freezing point of 1m NaCl solution in water.",
+      "exerciseAnswer": "ΔT_f = K_f × m × i = 1.86 × 1 × 2 = 3.72°C; Freezing point = 0 - 3.72 = -3.72°C",
+      "keyTakeaway": "ΔT_b = K_b × m × i; ΔT_f = K_f × m × i; solutions boil higher, freeze lower"
+    },
+    {
+      "id": "chem_concept_039",
+      "title": "Osmosis and Osmotic Pressure",
+      "content": "Osmosis is the spontaneous movement of solvent through a semipermeable membrane from dilute to concentrated solution.\n\n**Osmotic Pressure (π)**:\n• Pressure needed to prevent osmosis\n• π = MRT × i (van't Hoff equation)\n• M = molarity, R = gas constant, T = temperature (K)\n\n**Types of Solutions**:\n• Isotonic: Equal concentration\n• Hypertonic: Higher concentration\n• Hypotonic: Lower concentration\n\n**Applications**:\n• Biological cell function\n• Water purification (reverse osmosis)\n• Food preservation",
+      "detailedExplanation": "Osmosis occurs naturally to equalize concentrations. In biology, isotonic solutions maintain cell shape, hypertonic causes shrinkage (crenation), hypotonic causes swelling (lysis). Reverse osmosis uses pressure to force solvent from concentrated to dilute side.",
+      "examTip": "GCE often tests osmosis in biological contexts - know isotonic, hypertonic, hypotonic!",
+      "exercise": "What happens to red blood cells in pure water? Why?",
+      "exerciseAnswer": "They burst - pure water is hypotonic, water enters cells by osmosis causing lysis",
+      "keyTakeaway": "Osmosis: solvent moves through membrane; π = MRT × i"
+    },
+    {
+      "id": "chem_concept_040",
+      "title": "Solubility Rules and Precipitation",
+      "content": "Solubility rules predict whether ionic compounds will dissolve in water or form precipitates.\n\n**Generally Soluble**:\n• Group 1 salts and NH₄⁺ salts\n• Nitrates (NO₃⁻), acetates (CH₃COO⁻)\n• Chlorides (except Ag⁺, Pb²⁺, Hg₂²⁺)\n• Sulfates (except Ba²⁺, Sr²⁺, Pb²⁺, Ca²⁺)\n\n**Generally Insoluble**:\n• Carbonates (except Group 1, NH₄⁺)\n• Phosphates (except Group 1, NH₄⁺)\n• Hydroxides (except Group 1, Ba²⁺, Sr²⁺, Ca²⁺)\n• Sulfides (except Group 1, 2, NH₄⁺)\n\n**Precipitation Reactions**:\n• Occur when insoluble product forms\n• Can be predicted using solubility rules",
+      "detailedExplanation": "These rules help predict double displacement reactions. If both possible products are soluble, no reaction occurs. If one product is insoluble, precipitation occurs. Memorizing the main exceptions is key.",
+      "examTip": "All exams test solubility rules - memorize the main soluble and insoluble groups!",
+      "exercise": "Will AgNO₃ + NaCl → AgCl + NaNO₃ produce precipitate?",
+      "exerciseAnswer": "Yes - AgCl is insoluble (exception to chloride rule)",
+      "keyTakeaway": "Solubility rules predict precipitation; know soluble groups and exceptions"
+    }
+  ],
+  "cards": [
+    {
+      "id": "chem_card_051",
+      "keypoint": "'Like dissolves like': polar dissolves polar, non-polar dissolves non-polar",
+      "mnemonic": "Like dissolves like",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Oil dissolves in:",
+        "options": ["Water", "Hexane", "Ethanol", "Vinegar"],
+        "answer": "Hexane",
+        "explanation": "Oil (non-polar) dissolves in hexane (non-polar) - like dissolves like"
+      }
+    },
+    {
+      "id": "chem_card_052",
+      "keypoint": "Molarity = moles solute / liters solution",
+      "mnemonic": "Molarity = moles per liter",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "2 moles in 1L solution has molarity:",
+        "options": ["1 M", "2 M", "0.5 M", "4 M"],
+        "answer": "2 M",
+        "explanation": "M = moles/L = 2 moles/1L = 2 M"
+      }
+    },
+    {
+      "id": "chem_card_053",
+      "keypoint": "Molality = moles solute / kg solvent",
+      "mnemonic": "Molality = moles per kg solvent",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Molality is temperature:",
+        "options": ["Dependent", "Independent", "Variable", "Constant"],
+        "answer": "Independent",
+        "explanation": "Molality uses mass (constant), so temperature independent"
+      }
+    },
+    {
+      "id": "chem_card_054",
+      "keypoint": "Dilution: M₁V₁ = M₂V₂",
+      "mnemonic": "M1 V1 = M2 V2",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Diluting 100mL of 2M to 200mL gives:",
+        "options": ["1 M", "2 M", "4 M", "0.5 M"],
+        "answer": "1 M",
+        "explanation": "M₁V₁ = M₂V₂ → 2×100 = M₂×200 → M₂ = 1 M"
+      }
+    },
+    {
+      "id": "chem_card_055",
+      "keypoint": "Colligative properties depend on particle number, not identity",
+      "mnemonic": "Colligative = particle counting",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Which property is colligative?",
+        "options": ["Color", "Boiling point elevation", "Density", "Refractive index"],
+        "answer": "Boiling point elevation",
+        "explanation": "Boiling point elevation depends on number of solute particles"
+      }
+    },
+    {
+      "id": "chem_card_056",
+      "keypoint": "ΔT_f = K_f × m × i (freezing point depression)",
+      "mnemonic": "Delta Tf = Kf m i",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "K_f for water is:",
+        "options": ["0.512", "1.86", "2.53", "3.63"],
+        "answer": "1.86",
+        "explanation": "Water cryoscopic constant K_f = 1.86 °C/m"
+      }
+    },
+    {
+      "id": "chem_card_057",
+      "keypoint": "Osmosis: solvent moves to equalize concentration",
+      "mnemonic": "Osmosis = solvent migration",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Osmosis involves movement of:",
+        "options": ["Solute", "Solvent", "Both", "Neither"],
+        "answer": "Solvent",
+        "explanation": "Osmosis is solvent movement through semipermeable membrane"
+      }
+    },
+    {
+      "id": "chem_card_058",
+      "keypoint": "Most Group 1 salts are soluble",
+      "mnemonic": "Group 1 salts = soluble",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Which is generally soluble?",
+        "options": ["NaCl", "AgCl", "PbCl₂", "Hg₂Cl₂"],
+        "answer": "NaCl",
+        "explanation": "Group 1 chlorides are soluble; Ag⁺, Pb²⁺, Hg₂²⁺ chlorides are exceptions"
+      }
+    },
+    {
+      "id": "chem_card_059",
+      "keypoint": "Van't Hoff factor i = particles per formula unit",
+      "mnemonic": "i = particle counter",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "i for NaCl is:",
+        "options": ["1", "2", "3", "4"],
+        "answer": "2",
+        "explanation": "NaCl → Na⁺ + Cl⁻ (2 particles)"
+      }
+    },
+    {
+      "id": "chem_card_060",
+      "keypoint": "Raoult's Law: P_solution = X_solvent × P°_solvent",
+      "mnemonic": "Raoult: Psolution = Xsolvent × P°solvent",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Raoult's Law applies to:",
+        "options": ["Ideal solutions", "All solutions", "Gases only", "Solids only"],
+        "answer": "Ideal solutions",
+        "explanation": "Raoult's Law describes ideal solution behavior"
+      }
+    }
+  ],
+  "jambPracticeQuestions": [
+    {
+      "id": "chem_jamb_026",
+      "question": "'Like dissolves like' means:",
+      "options": ["Polar dissolves polar", "Hot dissolves cold", "Heavy dissolves light", "All substances mix"],
+      "answer": "Polar dissolves polar",
+      "explanation": "Polar solvents dissolve polar solutes; non-polar dissolve non-polar",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "chem_jamb_027",
+      "question": "Molarity of 2 moles NaCl in 0.5L solution is:",
+      "options": ["1 M", "2 M", "4 M", "0.25 M"],
+      "answer": "4 M",
+      "explanation": "M = moles/L = 2/0.5 = 4 M",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "chem_jamb_028",
+      "question": "Which has greatest freezing point depression?",
+      "options": ["1m glucose", "1m NaCl", "1m CaCl₂", "1m urea"],
+      "answer": "1m CaCl₂",
+      "explanation": "CaCl₂ has i=3 (Ca²⁺ + 2Cl⁻), greatest particle concentration",
+      "difficulty": "Medium",
+      "exams": ["WAEC", "GCE"]
+    },
+    {
+      "id": "chem_jamb_029",
+      "question": "Volume of 12M HCl needed to make 1L of 3M HCl is:",
+      "options": ["250 mL", "500 mL", "750 mL", "125 mL"],
+      "answer": "250 mL",
+      "explanation": "M₁V₁ = M₂V₂ → 12×V₁ = 3×1000 → V₁ = 250 mL",
+      "difficulty": "Medium",
+      "exams": ["JAMB", "GCE"]
+    },
+    {
+      "id": "chem_jamb_030",
+      "question": "Which compound is insoluble?",
+      "options": ["NaCl", "KNO₃", "AgCl", "NH₄Cl"],
+      "answer": "AgCl",
+      "explanation": "Ag⁺ chloride is exception to chloride solubility rule",
+      "difficulty": "Medium",
+      "exams": ["WAEC", "GCE"]
+    },
+    {
+      "id": "chem_jamb_031",
+      "question": "Freezing point of 2m NaCl solution in water is approximately:",
+      "options": ["-1.86°C", "-3.72°C", "-7.44°C", "0°C"],
+      "answer": "-7.44°C",
+      "explanation": "ΔT_f = K_f × m × i = 1.86 × 2 × 2 = 7.44°C; Freezing point = 0 - 7.44 = -7.44°C",
+      "difficulty": "Hard",
+      "exams": ["GCE"]
+    }
+  ]
+}

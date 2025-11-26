@@ -1,0 +1,318 @@
+{
+  "id": "math_topic_007",
+  "title": "Trigonometry (Basic Ratios & Right-Angled Triangles)",
+  "slug": "trigonometry-basic-ratios",
+  "description": "Introduction to trigonometric ratios (sine, cosine, tangent) in right-angled triangles. Covers SOH-CAH-TOA, finding missing sides and angles, and basic applications including angles of elevation and depression.",
+  "subject": "mathematics",
+  "exams": ["JAMB", "WAEC", "GCE"],
+  "priority": "high",
+  "estimatedQuestions": {
+    "JAMB": "5-8 questions",
+    "WAEC": "7-12 questions",
+    "GCE": "6-10 questions"
+  },
+  "topic": "trigonometry_basic_ratios",
+
+  "learningObjectives": [
+    "Define sine, cosine and tangent ratios in right-angled triangles",
+    "Use SOH-CAH-TOA to identify correct ratio for given situation",
+    "Calculate unknown sides in right-angled triangles using trig ratios",
+    "Calculate unknown angles in right-angled triangles using inverse trig functions",
+    "Solve practical problems involving angles of elevation and depression",
+    "Apply trigonometric ratios to real-world situations (heights, distances)"
+  ],
+
+  "keyFormulas": [
+    "SOH: sin θ = Opposite/Hypotenuse",
+    "CAH: cos θ = Adjacent/Hypotenuse", 
+    "TOA: tan θ = Opposite/Adjacent",
+    "Pythagoras: a² + b² = c²",
+    "Angle sum of triangle: 180°",
+    "Angle of elevation = Angle of depression (alternate angles)"
+  ],
+
+  "commonExamMistakes": [
+    "Using wrong ratio (mixing up SOH-CAH-TOA)",
+    "Using adjacent side instead of opposite or vice versa",
+    "Forgetting to use inverse trig function when finding angles",
+    "Using degrees instead of radians (or vice versa) on calculator",
+    "Not identifying the hypotenuse correctly in right-angled triangles",
+    "Confusing angle of elevation with angle of depression",
+    "Rounding too early in multi-step problems"
+  ],
+
+  "conceptCards": [
+    {
+      "id": "math_concept_061",
+      "title": "SOH-CAH-TOA - The Foundation",
+      "content": "Sine = Opposite/Hypotenuse, Cosine = Adjacent/Hypotenuse, Tangent = Opposite/Adjacent.",
+      "detailedExplanation": "In a right-angled triangle, choose an angle (not the right angle). The side opposite that angle is 'opposite', the side next to it (but not hypotenuse) is 'adjacent', and the longest side is 'hypotenuse'. SOH-CAH-TOA helps remember which ratio uses which sides.",
+      "examTip": "Always start by labeling sides as O, A, H relative to your chosen angle.",
+      "exercise": "In a right triangle, angle = 30°, opposite = 5, hypotenuse = 10. Find sin 30°.",
+      "exerciseAnswer": "sin 30° = Opposite/Hypotenuse = 5/10 = 0.5",
+      "keyTakeaway": "SOH-CAH-TOA is your roadmap - use it to choose the correct ratio."
+    },
+    {
+      "id": "math_concept_062",
+      "title": "Finding Missing Sides",
+      "content": "Use trig ratios to find unknown sides when you know one side and one angle.",
+      "detailedExplanation": "Identify known side and unknown side relative to given angle. Choose ratio that connects them. Set up equation and solve. E.g., if finding opposite side and know hypotenuse, use sin θ = O/H.",
+      "examTip": "Cross-multiply to solve: if sin θ = O/H, then O = H × sin θ",
+      "exercise": "Angle = 40°, hypotenuse = 15. Find opposite side.",
+      "exerciseAnswer": "O = H × sin θ = 15 × sin 40° ≈ 15 × 0.6428 ≈ 9.64",
+      "keyTakeaway": "Unknown side = Known side × trig ratio (arrange formula appropriately)."
+    },
+    {
+      "id": "math_concept_063",
+      "title": "Finding Missing Angles",
+      "content": "Use inverse trig functions (sin⁻¹, cos⁻¹, tan⁻¹) to find angles.",
+      "detailedExplanation": "When you know two sides, calculate the ratio, then use inverse function to find the angle. On calculator: shift+sin for sin⁻¹, etc. Always check your answer makes sense (acute in right triangle).",
+      "examTip": "After finding angle, verify it's reasonable - should be between 0° and 90° for right triangles.",
+      "exercise": "Opposite = 8, adjacent = 6. Find the angle.",
+      "exerciseAnswer": "tan θ = 8/6 = 1.333 → θ = tan⁻¹(1.333) ≈ 53.1°",
+      "keyTakeaway": "Use inverse trig functions when the unknown is the angle."
+    },
+    {
+      "id": "math_concept_064",
+      "title": "Angles of Elevation & Depression",
+      "content": "Angle of elevation: looking up from horizontal. Angle of depression: looking down from horizontal.",
+      "detailedExplanation": "These are measured from the horizontal line. Angle of elevation = angle of depression (alternate angles). Draw diagrams to visualize - horizontal line is crucial reference.",
+      "examTip": "Always draw the horizontal line first when solving elevation/depression problems.",
+      "exercise": "From 20m tall building, angle of depression to object is 30°. Find distance to object.",
+      "exerciseAnswer": "tan 30° = 20/distance → distance = 20/tan 30° ≈ 20/0.577 ≈ 34.64m",
+      "keyTakeaway": "Angle of elevation = angle of depression; draw horizontal reference line."
+    },
+    {
+      "id": "math_concept_065",
+      "title": "Special Angles & Exact Values",
+      "content": "Memorize exact values for 30°, 45°, 60° - they frequently appear in exams.",
+      "detailedExplanation": "30°: sin=1/2, cos=√3/2, tan=1/√3. 45°: sin=1/√2, cos=1/√2, tan=1. 60°: sin=√3/2, cos=1/2, tan=√3. These come from special right triangles.",
+      "examTip": "Learn the pattern: sin 0°, 30°, 45°, 60°, 90° = √0/2, √1/2, √2/2, √3/2, √4/2",
+      "exercise": "Find exact value of sin 60°.",
+      "exerciseAnswer": "sin 60° = √3/2",
+      "keyTakeaway": "Memorize exact values for 30°, 45°, 60° - they save time and are exact."
+    },
+      {
+    "id": "math_concept_066",
+    "title": "Pythagoras Theorem",
+    "content": "In a right-angled triangle, the square of hypotenuse = sum of squares of other two sides.",
+    "detailedExplanation": "If a and b are legs, and c is hypotenuse: a² + b² = c². Useful for finding missing sides when trig is not required.",
+    "examTip": "Use Pythagoras first if the triangle involves perpendicular sides and hypotenuse before trig ratios.",
+    "exercise": "Legs = 6, 8. Find hypotenuse.",
+    "exerciseAnswer": "c² = 6² + 8² = 36 + 64 = 100 → c = 10",
+    "keyTakeaway": "Pythagoras is a fast check for right triangles."
+  },
+  {
+    "id": "math_concept_067",
+    "title": "Complementary & Supplementary Angles",
+    "content": "Complementary angles sum to 90°, Supplementary sum to 180°.",
+    "detailedExplanation": "In triangle problems, check if angles are complementary or supplementary. Especially important for elevation/depression questions.",
+    "examTip": "Angle inside right triangle: 90° - known angle = unknown angle.",
+    "exercise": "Angle A = 30°, find complementary angle.",
+    "exerciseAnswer": "90 - 30 = 60°",
+    "keyTakeaway": "Complementary + Supplementary angles help quickly find unknowns."
+  },
+  {
+    "id": "math_concept_068",
+    "title": "Trigonometric Ratios of 45° Triangle",
+    "content": "In 45°-45°-90° triangle: legs equal, hypotenuse = leg × √2.",
+    "detailedExplanation": "Sine and cosine of 45° both = 1/√2. Tan 45° = 1. Use symmetry to simplify calculations.",
+    "examTip": "Recognize 45° triangles in diagrams to save time.",
+    "exercise": "Leg = 5. Find hypotenuse.",
+    "exerciseAnswer": "Hypotenuse = 5 × √2 ≈ 7.07",
+    "keyTakeaway": "45° triangles are isosceles right triangles."
+  },
+  {
+    "id": "math_concept_069",
+    "title": "Trigonometric Ratios of 30°-60° Triangle",
+    "content": "In 30°-60°-90° triangle: short leg = x, long leg = x√3, hypotenuse = 2x.",
+    "detailedExplanation": "Sine, cosine, tangent values can be derived from this. Recognize these special triangles in exams.",
+    "examTip": "Label sides relative to 30° or 60° carefully; do not confuse short and long leg.",
+    "exercise": "Short leg = 4. Find hypotenuse.",
+    "exerciseAnswer": "Hypotenuse = 2 × 4 = 8",
+    "keyTakeaway": "30°-60°-90° triangles have fixed side ratios."
+  },
+  {
+    "id": "math_concept_070",
+    "title": "Word Problems with Heights & Distances",
+    "content": "Combine trig ratios, Pythagoras, and angles of elevation/depression.",
+    "detailedExplanation": "Draw diagram, label sides and angles, choose correct formula. Often includes building height, distance from base, or angle of elevation.",
+    "examTip": "Always sketch and label before solving; avoid mixing sides relative to angles.",
+    "exercise": "Angle of elevation = 30°, distance from building = 20m. Find height.",
+    "exerciseAnswer": "tan 30° = h/20 → h = 20 × tan 30° ≈ 20 × 0.577 ≈ 11.54m",
+    "keyTakeaway": "Drawing diagram + choosing correct ratio solves most word problems."
+  }
+  ],
+
+  "cards": [
+    {
+      "id": "math_card_061",
+      "keypoint": "SOH: sin = Opposite/Hypotenuse",
+      "mnemonic": "Some Old Hippie",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Which ratio uses Opposite/Hypotenuse?",
+        "options": ["Sine", "Cosine", "Tangent", "Cotangent"],
+        "answer": "Sine",
+        "explanation": "SOH: Sine = Opposite/Hypotenuse"
+      }
+    },
+    {
+      "id": "math_card_062",
+      "keypoint": "CAH: cos = Adjacent/Hypotenuse",
+      "mnemonic": "Caught Another Hippie",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "cos θ uses which sides?",
+        "options": ["Opposite/Hypotenuse", "Adjacent/Hypotenuse", "Opposite/Adjacent", "Hypotenuse/Opposite"],
+        "answer": "Adjacent/Hypotenuse",
+        "explanation": "CAH: Cosine = Adjacent/Hypotenuse"
+      }
+    },
+    {
+      "id": "math_card_063",
+      "keypoint": "TOA: tan = Opposite/Adjacent",
+      "mnemonic": "Tripping On Acid",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "tan 45° equals:",
+        "options": ["1", "0", "√3", "1/√2"],
+        "answer": "1",
+        "explanation": "tan 45° = Opposite/Adjacent = 1 (equal sides in 45° right triangle)"
+      }
+    },
+    {
+      "id": "math_card_064",
+      "keypoint": "Use inverse trig to find angles",
+      "mnemonic": "Reverse the ratio to find angle",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "If sin θ = 0.5, how do you find θ?",
+        "options": ["θ = sin⁻¹(0.5)", "θ = 1/sin(0.5)", "θ = sin(0.5)", "θ = 0.5/sin"],
+        "answer": "θ = sin⁻¹(0.5)",
+        "explanation": "Use inverse sine function to find the angle"
+      }
+    },
+    {
+      "id": "math_card_065",
+      "keypoint": "Angle of elevation = angle of depression",
+      "mnemonic": "Up equals down (alternate angles)",
+      "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "If you look down 25° at an object, its angle of elevation to you is:",
+        "options": ["25°", "65°", "155°", "335°"],
+        "answer": "25°",
+        "explanation": "Angle of depression equals angle of elevation (alternate angles)"
+      }
+    },
+      {
+    "id": "math_card_066",
+    "keypoint": "Pythagoras: a² + b² = c²",
+    "mnemonic": "A Square Plus B Square = C Square",
+    "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+    "quiz": {
+      "question": "If a = 3, b = 4, find hypotenuse c.",
+      "options": ["5", "6", "7", "8"],
+      "answer": "5",
+      "explanation": "c² = 3² + 4² = 9 + 16 = 25 → c = 5"
+    }
+  },
+  {
+    "id": "math_card_067",
+    "keypoint": "Complementary angles sum to 90°",
+    "mnemonic": "Complements = 90°",
+    "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "Medium"},
+    "quiz": {
+      "question": "Angle A = 35°. Complementary angle?",
+      "options": ["55°", "45°", "65°", "75°"],
+      "answer": "55°",
+      "explanation": "90 - 35 = 55°"
+    }
+  },
+  {
+    "id": "math_card_068",
+    "keypoint": "45° triangle: hypotenuse = leg × √2",
+    "mnemonic": "45° → Legs equal, Hyp = Leg × √2",
+    "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "Medium"},
+    "quiz": {
+      "question": "Leg = 7. Find hypotenuse in 45° triangle.",
+      "options": ["7", "7√2", "14", "14√2"],
+      "answer": "7√2",
+      "explanation": "Hypotenuse = 7 × √2 ≈ 9.899"
+    }
+  },
+  {
+    "id": "math_card_069",
+    "keypoint": "30°-60°-90° triangle sides: x, x√3, 2x",
+    "mnemonic": "Short leg x, long leg x√3, hyp 2x",
+    "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+    "quiz": {
+      "question": "Short leg = 5. Hypotenuse?",
+      "options": ["5", "5√3", "10", "10√3"],
+      "answer": "10",
+      "explanation": "Hypotenuse = 2 × short leg = 2 × 5 = 10"
+    }
+  },
+  {
+    "id": "math_card_070",
+    "keypoint": "Word problems: heights & distances",
+    "mnemonic": "Draw diagram → Label → Solve",
+    "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+    "quiz": {
+      "question": "Angle = 30°, distance = 20m. Find height.",
+      "options": ["10m", "11.54m", "15m", "20m"],
+      "answer": "11.54m",
+      "explanation": "tan 30° = h/20 → h = 20 × tan 30° ≈ 11.54m"
+    }
+  }
+
+  ],
+
+  "jambPracticeQuestions": [
+    {
+      "id": "math_jamb_031",
+      "question": "In a right-angled triangle, opposite = 4, hypotenuse = 5. Find sin θ.",
+      "options": ["0.8", "0.6", "1.25", "0.4"],
+      "answer": "0.8",
+      "explanation": "sin θ = Opposite/Hypotenuse = 4/5 = 0.8",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_032",
+      "question": "A ladder leans against a wall making 60° with ground. If ladder is 10m long, how high up the wall does it reach?",
+      "options": ["8.66m", "5m", "10m", "17.32m"],
+      "answer": "8.66m",
+      "explanation": "Height = Hypotenuse × sin 60° = 10 × (√3/2) ≈ 10 × 0.866 = 8.66m",
+      "difficulty": "Medium",
+      "exams": ["JAMB", "WAEC"]
+    },
+    {
+      "id": "math_jamb_033",
+      "question": "From top of 30m tower, angle of depression to object is 45°. How far is object from tower base?",
+      "options": ["30m", "15m", "42.43m", "60m"],
+      "answer": "30m",
+      "explanation": "tan 45° = 1 = opposite/adjacent = 30/distance → distance = 30m",
+      "difficulty": "Medium",
+      "exams": ["WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_034",
+      "question": "What is the exact value of cos 30°?",
+      "options": ["1/2", "√3/2", "1/√2", "√3"],
+      "answer": "√3/2",
+      "explanation": "cos 30° = √3/2 (from special right triangle)",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_035",
+      "question": "In right triangle, adjacent = 12, opposite = 5. Find the angle θ.",
+      "options": ["22.6°", "67.4°", "45°", "30°"],
+      "answer": "22.6°",
+      "explanation": "tan θ = 5/12 ≈ 0.4167 → θ = tan⁻¹(0.4167) ≈ 22.6°",
+      "difficulty": "Medium",
+      "exams": ["JAMB", "GCE"]
+    }
+  ]
+}

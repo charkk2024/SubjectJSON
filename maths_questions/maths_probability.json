@@ -1,0 +1,322 @@
+{
+  "id": "math_topic_011",
+  "title": "Probability",
+  "slug": "probability",
+  "description": "Fundamental concepts of probability including sample space, events, probability calculations, independent and dependent events, mutually exclusive events, and real-world applications.",
+  "subject": "mathematics",
+  "exams": ["JAMB", "WAEC", "GCE"],
+  "priority": "high",
+  "estimatedQuestions": {
+    "JAMB": "4-7 questions",
+    "WAEC": "6-10 questions",
+    "GCE": "5-8 questions"
+  },
+  "topic": "probability",
+
+  "learningObjectives": [
+    "Define and calculate probability of single events",
+    "Understand and use sample space and events",
+    "Calculate probability of combined events (AND, OR)",
+    "Distinguish between independent and dependent events",
+    "Identify mutually exclusive events",
+    "Use probability trees for multi-stage experiments",
+    "Apply probability concepts to real-world situations",
+    "Calculate expected values"
+  ],
+
+  "keyFormulas": [
+    "Probability = Number of favorable outcomes / Total number of possible outcomes",
+    "P(A) = n(A) / n(S) where S is sample space",
+    "P(A or B) = P(A) + P(B) - P(A and B)",
+    "P(A and B) = P(A) × P(B) for independent events",
+    "P(A and B) = P(A) × P(B|A) for dependent events",
+    "P(not A) = 1 - P(A)",
+    "For mutually exclusive events: P(A or B) = P(A) + P(B)",
+    "Expected value = Σ(x × P(x))"
+  ],
+
+  "commonExamMistakes": [
+    "Confusing independent and dependent events",
+    "Adding probabilities for non-mutually exclusive events without subtraction",
+    "Using multiplication rule for 'OR' situations",
+    "Forgetting to subtract overlap in union probability",
+    "Miscalculating sample space size",
+    "Assuming events are independent when they are not",
+    "Not simplifying probability fractions",
+    "Confusing conditional probability notation"
+  ],
+
+  "conceptCards": [
+    {
+      "id": "math_concept_101",
+      "title": "Basic Probability Concepts",
+      "content": "Probability = Favorable outcomes / Total possible outcomes",
+      "detailedExplanation": "Probability measures how likely an event is to occur. Range: 0 (impossible) to 1 (certain). Sample space (S) is all possible outcomes. Event (A) is subset of sample space. P(A) = n(A)/n(S).",
+      "examTip": "Always identify the sample space first - this prevents missing possible outcomes.",
+      "exercise": "A fair die is rolled. Find probability of getting an even number.",
+      "exerciseAnswer": "Sample space = {1,2,3,4,5,6}, Even numbers = {2,4,6}, P(even) = 3/6 = 1/2",
+      "keyTakeaway": "Probability = Number of favorable outcomes ÷ Total outcomes"
+    },
+    {
+      "id": "math_concept_102",
+      "title": "Complementary Events",
+      "content": "P(A') = 1 - P(A) where A' is complement of A",
+      "detailedExplanation": "The complement of an event A (written A') consists of all outcomes NOT in A. Since P(A) + P(A') = 1, we can find P(A') = 1 - P(A). Useful when it's easier to calculate probability of event not happening.",
+      "examTip": "Use complements when 'at least one' or 'not all' type questions appear.",
+      "exercise": "Probability of rain tomorrow is 0.3. Find probability of no rain.",
+      "exerciseAnswer": "P(no rain) = 1 - P(rain) = 1 - 0.3 = 0.7",
+      "keyTakeaway": "P(not A) = 1 - P(A)"
+    },
+    {
+      "id": "math_concept_103",
+      "title": "Independent Events",
+      "content": "P(A and B) = P(A) × P(B) for independent events",
+      "detailedExplanation": "Two events are independent if occurrence of one doesn't affect the other. To find probability both occur, multiply their individual probabilities. Examples: tossing coins, rolling dice multiple times.",
+      "examTip": "Check if events are independent - if outcome of first doesn't change probability of second.",
+      "exercise": "Two coins tossed. Find probability both show heads.",
+      "exerciseAnswer": "P(HH) = P(H) × P(H) = 1/2 × 1/2 = 1/4",
+      "keyTakeaway": "For independent events: P(A and B) = P(A) × P(B)"
+    },
+    {
+      "id": "math_concept_104",
+      "title": "Mutually Exclusive Events",
+      "content": "P(A or B) = P(A) + P(B) for mutually exclusive events",
+      "detailedExplanation": "Events are mutually exclusive if they cannot occur together (no overlap). For such events, probability of A OR B is sum of individual probabilities. If events can occur together, use general addition rule.",
+      "examTip": "Mutually exclusive means A and B cannot happen at same time - check for overlap.",
+      "exercise": "Die rolled. Find probability of getting 2 or 5.",
+      "exerciseAnswer": "P(2 or 5) = P(2) + P(5) = 1/6 + 1/6 = 2/6 = 1/3",
+      "keyTakeaway": "For mutually exclusive: P(A or B) = P(A) + P(B)"
+    },
+    {
+      "id": "math_concept_105",
+      "title": "Probability Tree Diagrams",
+      "content": "Visual tool for multi-stage probability problems",
+      "detailedExplanation": "Tree diagrams show all possible outcomes of multi-stage experiments. Multiply along branches for 'AND' probabilities, add different branches for 'OR' probabilities. Useful for dependent and independent events.",
+      "examTip": "Label branches with probabilities, multiply along paths, add probabilities of favorable paths.",
+      "exercise": "Bag has 3 red, 2 blue marbles. Two drawn with replacement. Find P(both red).",
+      "exerciseAnswer": "P(red) = 3/5 each time. P(both red) = 3/5 × 3/5 = 9/25",
+      "keyTakeaway": "Tree diagrams organize multi-stage probability calculations"
+    },
+      {
+    "id": "math_concept_106",
+    "title": "Dependent Events",
+    "content": "Probability changes because one event affects the other",
+    "detailedExplanation": "Events are dependent if the outcome of one affects the probability of the other. Formula: P(A and B) = P(A) × P(B|A). Example: Drawing cards without replacement.",
+    "examTip": "Always check if sample space changes after first event.",
+    "exercise": "A bag has 3 red, 2 blue balls. Two drawn without replacement. Find P(first red and second blue).",
+    "exerciseAnswer": "P(first red) = 3/5, P(second blue|first red) = 2/4 → 3/5 × 2/4 = 6/20 = 3/10",
+    "keyTakeaway": "Dependent events require conditional probability"
+  },
+  {
+    "id": "math_concept_107",
+    "title": "Combined Events (OR)",
+    "content": "Probability of A or B: P(A or B) = P(A) + P(B) - P(A and B)",
+    "detailedExplanation": "For any two events, the probability that at least one occurs is sum minus overlap. Ensures no double counting.",
+    "examTip": "Always subtract P(A and B) if events are not mutually exclusive.",
+    "exercise": "Die rolled. P(even or multiple of 3) = ?",
+    "exerciseAnswer": "Even={2,4,6}, multiple of 3={3,6}, intersection={6}. P=3/6+2/6-1/6=4/6=2/3",
+    "keyTakeaway": "Avoid double counting when events overlap"
+  },
+  {
+    "id": "math_concept_108",
+    "title": "Expected Value",
+    "content": "Weighted average outcome based on probability",
+    "detailedExplanation": "Expected value E(X) = Σ(x × P(x)) over all possible outcomes. Represents long-term average if experiment repeated many times.",
+    "examTip": "Multiply each outcome by its probability, then sum all products.",
+    "exercise": "A die is rolled. Find expected value of number shown.",
+    "exerciseAnswer": "(1+2+3+4+5+6)/6 = 21/6 = 3.5",
+    "keyTakeaway": "E(X) = sum of outcome × probability"
+  },
+  {
+    "id": "math_concept_109",
+    "title": "Conditional Probability",
+    "content": "Probability of B given A has occurred: P(B|A) = P(A and B)/P(A)",
+    "detailedExplanation": "Conditional probability adjusts for known information. Used for dependent events. Example: Drawing a red card given first card was red.",
+    "examTip": "Always divide joint probability by probability of given event.",
+    "exercise": "Bag has 3 red, 2 blue. Two drawn without replacement. Find P(second blue | first red).",
+    "exerciseAnswer": "P(second blue | first red) = P(first red and second blue)/P(first red) = (3/5 × 2/4)/(3/5) = 1/2",
+    "keyTakeaway": "Conditional probability = joint / given event"
+  },
+  {
+    "id": "math_concept_110",
+    "title": "Multi-stage Experiments",
+    "content": "Break problems into stages, combine probabilities",
+    "detailedExplanation": "Use probability rules across stages. Multiply along branches for AND, add for OR. Tree diagrams help visualize.",
+    "examTip": "Label each stage carefully; check if events are independent or dependent.",
+    "exercise": "Two dice rolled. P(first die even and second die >4)?",
+    "exerciseAnswer": "P(first even)=3/6, P(second >4)=2/6, independent → 3/6×2/6=1/6",
+    "keyTakeaway": "Stage-wise multiplication for AND events"
+  }
+  ],
+
+  "cards": [
+    {
+      "id": "math_card_101",
+      "keypoint": "Probability range: 0 to 1",
+      "mnemonic": "0=impossible, 1=certain",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Which cannot be a probability value?",
+        "options": ["1.5", "0.5", "0", "1"],
+        "answer": "1.5",
+        "explanation": "Probability must be between 0 and 1 inclusive"
+      }
+    },
+    {
+      "id": "math_card_102",
+      "keypoint": "P(not A) = 1 - P(A)",
+      "mnemonic": "Complement = 1 minus",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "If P(rain)=0.3, P(no rain)=?",
+        "options": ["0.7", "0.3", "0.5", "1.3"],
+        "answer": "0.7",
+        "explanation": "P(no rain) = 1 - 0.3 = 0.7"
+      }
+    },
+    {
+      "id": "math_card_103",
+      "keypoint": "Independent: P(A and B) = P(A)×P(B)",
+      "mnemonic": "Independent → Multiply",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Two coins: P(both heads) = ?",
+        "options": ["1/4", "1/2", "1/3", "2/3"],
+        "answer": "1/4",
+        "explanation": "P(H and H) = 1/2 × 1/2 = 1/4"
+      }
+    },
+    {
+      "id": "math_card_104",
+      "keypoint": "Mutually exclusive: P(A or B) = P(A)+P(B)",
+      "mnemonic": "No overlap → Add",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Die: P(1 or 6) = ?",
+        "options": ["1/3", "1/6", "2/3", "1/2"],
+        "answer": "1/3",
+        "explanation": "P(1 or 6) = 1/6 + 1/6 = 2/6 = 1/3"
+      }
+    },
+    {
+      "id": "math_card_105",
+      "keypoint": "Sample space = all possible outcomes",
+      "mnemonic": "Everything that could happen",
+      "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+      "quiz": {
+        "question": "Sample space for coin toss is:",
+        "options": ["{H, T}", "{H}", "{T}", "{H, H}"],
+        "answer": "{H, T}",
+        "explanation": "All possible outcomes: Head or Tail"
+      }
+    },
+    {
+    "id": "math_card_106",
+    "keypoint": "Dependent: probability changes with prior outcome",
+    "mnemonic": "First affects second",
+    "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "High"},
+    "quiz": {
+      "question": "Two balls drawn without replacement. Dependent event example?",
+      "options": ["Both heads on coin toss", "Drawing two red balls from bag", "Rolling die twice", "Flipping coin twice"],
+      "answer": "Drawing two red balls from bag",
+      "explanation": "Without replacement, second draw depends on first"
+    }
+  },
+  {
+    "id": "math_card_107",
+    "keypoint": "P(A or B) = P(A)+P(B)-P(A and B)",
+    "mnemonic": "Add minus overlap",
+    "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "Medium"},
+    "quiz": {
+      "question": "Die rolled. P(even or multiple of 3) = ?",
+      "options": ["2/3", "1/2", "5/6", "1/3"],
+      "answer": "2/3",
+      "explanation": "Even={2,4,6}, multiple of 3={3,6}, intersection=6 → P=3/6+2/6-1/6=4/6=2/3"
+    }
+  },
+  {
+    "id": "math_card_108",
+    "keypoint": "Expected value = Σ(x×P(x))",
+    "mnemonic": "Average weighted outcome",
+    "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "Medium"},
+    "quiz": {
+      "question": "Expected value of die roll?",
+      "options": ["3.5", "3", "4", "2.5"],
+      "answer": "3.5",
+      "explanation": "(1+2+3+4+5+6)/6 = 21/6 = 3.5"
+    }
+  },
+  {
+    "id": "math_card_109",
+    "keypoint": "Conditional: P(B|A) = P(A and B)/P(A)",
+    "mnemonic": "Given event adjustment",
+    "examFocus": {"JAMB": "High", "WAEC": "High", "GCE": "High"},
+    "quiz": {
+      "question": "Bag 3 red,2 blue. P(second blue|first red)?",
+      "options": ["1/2", "2/5", "3/5", "3/10"],
+      "answer": "1/2",
+      "explanation": "P(second blue|first red) = (3/5 × 2/4)/(3/5) = 1/2"
+    }
+  },
+  {
+    "id": "math_card_110",
+    "keypoint": "Multi-stage: multiply along stages for AND",
+    "mnemonic": "Stage-wise multiplication",
+    "examFocus": {"JAMB": "Medium", "WAEC": "High", "GCE": "Medium"},
+    "quiz": {
+      "question": "Two dice: first even, second >4. P=?",
+      "options": ["1/6", "1/4", "1/3", "1/2"],
+      "answer": "1/6",
+      "explanation": "P(first even)=3/6, P(second>4)=2/6 → 3/6×2/6=1/6"
+    }
+  }
+  ],
+
+  "jambPracticeQuestions": [
+    {
+      "id": "math_jamb_051",
+      "question": "A fair die is rolled. What is probability of getting prime number?",
+      "options": ["1/2", "1/3", "2/3", "1/6"],
+      "answer": "1/2",
+      "explanation": "Prime numbers on die: 2, 3, 5 → 3 outcomes. P(prime) = 3/6 = 1/2",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_052",
+      "question": "Two coins are tossed. Probability of getting at least one head is:",
+      "options": ["3/4", "1/2", "1/4", "1"],
+      "answer": "3/4",
+      "explanation": "Sample space: {HH, HT, TH, TT}. At least one head: {HH, HT, TH} → 3/4",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_053",
+      "question": "Bag has 4 red, 3 blue balls. One ball drawn. P(not red) = ?",
+      "options": ["3/7", "4/7", "1/2", "1/7"],
+      "answer": "3/7",
+      "explanation": "Total balls = 7, Blue balls = 3, P(not red) = P(blue) = 3/7",
+      "difficulty": "Easy",
+      "exams": ["JAMB", "WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_054",
+      "question": "Two dice rolled. Probability sum is 7 is:",
+      "options": ["1/6", "1/12", "1/18", "1/36"],
+      "answer": "1/6",
+      "explanation": "Sums of 7: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) → 6 outcomes. Total outcomes = 36. P(sum=7) = 6/36 = 1/6",
+      "difficulty": "Medium",
+      "exams": ["WAEC", "GCE"]
+    },
+    {
+      "id": "math_jamb_055",
+      "question": "Probability of event A is 0.4, event B is 0.5. If independent, P(A and B) = ?",
+      "options": ["0.2", "0.9", "0.1", "0.04"],
+      "answer": "0.2",
+      "explanation": "For independent events: P(A and B) = P(A) × P(B) = 0.4 × 0.5 = 0.2",
+      "difficulty": "Medium",
+      "exams": ["JAMB", "GCE"]
+    }
+  ]
+}
